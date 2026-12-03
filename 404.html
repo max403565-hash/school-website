@@ -1,57 +1,104 @@
+<!-- Website developed by [S.A.Chanuk Mithuja] -->
 <!DOCTYPE html>
-<html lang="si">
+<html lang="si" class="lang-si">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>404 — Page Not Found | Mo/Pelwatta Navodya Secondary College</title>
-<script>
-  // Ensure relative assets and links resolve correctly from any missing URL depth on GitHub Pages
-  (function() {
-    var path = window.location.pathname || '';
-    var origin = window.location.origin || (window.location.protocol + '//' + window.location.host);
-    var marker = '/school-website';
-    var idx = path.indexOf(marker);
-    var baseHref = (idx !== -1)
-      ? (origin + path.substring(0, idx + marker.length) + '/')
-      : (origin + '/');
-    var baseEl = document.createElement('base');
-    baseEl.href = baseHref;
-    document.head.insertBefore(baseEl, document.head.firstChild);
-    window.__SITE_BASE__ = baseHref;
-  })();
-</script>
-<link rel="icon" href="images/crest.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;700;800&family=Noto+Sans+Tamil:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="pelwatta-page" content="404" />
+  <meta name="robots" content="noindex" />
+  <title>පිටුව හමු නොවීය (404) — මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය</title>
+  <script>
+    // Resolve relative links and assets from any missing URL depth (e.g. GitHub Pages /school-website/a/b/c)
+    (function () {
+      var path = window.location.pathname || '';
+      var origin = window.location.origin || (window.location.protocol + '//' + window.location.host);
+      var marker = '/school-website';
+      var idx = path.indexOf(marker);
+      var baseHref = (idx !== -1)
+        ? (origin + path.substring(0, idx + marker.length) + '/')
+        : (origin + '/');
+      var baseEl = document.createElement('base');
+      baseEl.href = baseHref;
+      document.head.insertBefore(baseEl, document.head.firstChild);
+      window.__SITE_BASE__ = baseHref;
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="images/crest.svg" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-<div id="site-header"></div>
-<main class="container" style="padding:48px 16px; text-align:center">
-  <h1 style="font-size:4rem; color:var(--navy); margin:0">404</h1>
-  <p id="msg" style="color:var(--muted); margin:14px 0 24px">ඔබ සොයන පිටුව හමු නොවීය. / The page you're looking for doesn't exist.</p>
-  <a class="btn" href="index.html" id="home-link">මුල් පිටුව (Home)</a>
-</main>
-<footer class="site-footer" id="site-footer"></footer>
-<script src="assets/app.js"></script>
-<script>
-function renderBody(){
-  const lang = (typeof getLang === 'function') ? getLang() : (localStorage.getItem('pelwatta_lang') || 'si');
-  const msgEl = document.getElementById('msg');
-  if (msgEl) {
-    msgEl.textContent = lang === 'en' ? "The page you're looking for doesn't exist." :
-      (lang === 'ta' ? "நீங்கள் தேடும் பக்கம் இல்லை." : "ඔබ සොයන පිටුව හමු නොවීය.");
-  }
-  const homeBtn = document.getElementById('home-link');
-  if (homeBtn) {
-    const homeLabel = (window.SITE && SITE.common && SITE.common.nav && SITE.common.nav.home)
-      ? t(SITE.common.nav.home)
-      : (lang === 'en' ? "Home" : (lang === 'ta' ? "முகப்பு" : "මුල් පිටුව"));
-    homeBtn.textContent = homeLabel;
-    homeBtn.href = (window.__SITE_BASE__ || '') + 'index.html';
-  }
-}
-initPage('404', null, renderBody);
-</script>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div id="site-header-root"></div>
+
+  <main id="main" class="container" style="padding: 3.5rem 1rem 4.5rem;">
+    <div class="card" style="max-width: 640px; margin: 0 auto; text-align: center; padding: 2.5rem 1.5rem; border-top: 4px solid var(--gold);">
+      <div style="font-size: 3.25rem; line-height: 1; margin-bottom: 0.75rem;" aria-hidden="true">🧭</div>
+      <h1 style="font-size: clamp(2.5rem, 8vw, 4rem); color: var(--maroon); margin: 0 0 0.5rem; font-weight: 900;">404</h1>
+      <h2 id="nf-heading" style="font-size: 1.35rem; color: var(--navy); margin: 0 0 0.75rem; font-weight: 800;">පිටුව හමු නොවීය</h2>
+      <p id="nf-desc" class="muted" style="line-height: 1.7; margin: 0 auto 1.75rem; max-width: 480px;">
+        ඔබ සොයන පිටුව ඉවත් කර, නම වෙනස් කර, හෝ ලිපිනය වැරදී ඇත.
+      </p>
+      <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 0.75rem;">
+        <a class="btn-primary" href="index.html" id="nf-home-btn">🏠 මුල් පිටුව</a>
+        <button type="button" class="btn-gold" id="nf-search-btn">🔍 වෙබ් අඩවිය සොයන්න</button>
+        <a class="btn-secondary" href="news.html" id="nf-news-btn">📰 පුවත්</a>
+        <a class="btn-ghost" href="contact.html" id="nf-contact-btn">📞 සම්බන්ධ වන්න</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-root"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      function getLang() {
+        return (window.i18n && window.i18n.getLanguage) ? window.i18n.getLanguage() : 'si';
+      }
+
+      function updateTexts() {
+        const lang = getLang();
+        const heading = document.getElementById('nf-heading');
+        const desc = document.getElementById('nf-desc');
+        const homeBtn = document.getElementById('nf-home-btn');
+        const searchBtn = document.getElementById('nf-search-btn');
+        const newsBtn = document.getElementById('nf-news-btn');
+        const contactBtn = document.getElementById('nf-contact-btn');
+
+        if (heading) {
+          heading.textContent = lang === 'en' ? 'Page Not Found' : (lang === 'ta' ? 'பக்கம் கிடைக்கவில்லை' : 'පිටුව හමු නොවීය');
+        }
+        if (desc) {
+          desc.textContent = lang === 'en'
+            ? 'The page you are looking for may have been moved, renamed, or does not exist.'
+            : (lang === 'ta'
+              ? 'நீங்கள் தேடும் பக்கம் நகர்த்தப்பட்டிருக்கலாம் அல்லது இல்லாமல் இருக்கலாம்.'
+              : 'ඔබ සොයන පිටුව ඉවත් කර, නම වෙනස් කර, හෝ ලිපිනය වැරදී තිබිය හැක.');
+        }
+        if (homeBtn) homeBtn.textContent = lang === 'en' ? '🏠 Return Home' : (lang === 'ta' ? '🏠 முகப்பு' : '🏠 මුල් පිටුව');
+        if (searchBtn) searchBtn.textContent = lang === 'en' ? '🔍 Search Site' : (lang === 'ta' ? '🔍 தேடுக' : '🔍 වෙබ් අඩවිය සොයන්න');
+        if (newsBtn) newsBtn.textContent = lang === 'en' ? '📰 News' : (lang === 'ta' ? '📰 செய்திகள்' : '📰 පුවත්');
+        if (contactBtn) contactBtn.textContent = lang === 'en' ? '📞 Contact' : (lang === 'ta' ? '📞 தொடர்பு' : '📞 සම්බන්ධ වන්න');
+      }
+
+      const searchBtn = document.getElementById('nf-search-btn');
+      if (searchBtn) {
+        searchBtn.addEventListener('click', () => {
+          if (window.Pelwatta && window.Pelwatta.openSearch) {
+            window.Pelwatta.openSearch(searchBtn);
+          }
+        });
+      }
+
+      if (window.i18n && window.i18n.onLanguageChange) window.i18n.onLanguageChange(updateTexts);
+      window.addEventListener('languageChanged', updateTexts);
+
+      updateTexts();
+    })();
+  </script>
 </body>
 </html>

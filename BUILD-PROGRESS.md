@@ -92,4 +92,17 @@ This phase expands `xk92m-manage/index.html` into a complete, non-technical admi
 - **Unified School Name & Metadata**: Enforced single canonical spelling from `settings.json` across all page titles, OpenGraph, and Twitter cards with absolute image URLs.
 - **Zero Leading Slash Paths & 100% Translation Coverage**: Verified zero `/` paths across all assets/links and complete trilingual coverage across all pages.
 
+---
+
+## MASTER
+
+| Step | Scope | Status | Verification & Notes |
+| :--- | :--- | :---: | :--- |
+| **STEP 1** | Admin Panel Root-Cause Repair | **done** | Eliminated monolithic inline script in `xk92m-manage/index.html`; isolated `diagnostics.js`, `core.js`, and 21 tab modules under `xk92m-manage/js/tabs/`. Replaced inline handlers with `data-action` delegated dispatch. Diagnostics alert banner, Copy Report, Clear, and Automated Self-Test (**223 / 223 PASSED**) verified. Documented all controls in `BUTTONS.md`. |
+| **STEP 2** | Admin Functional Verification | **done** | Tested load, edit, validation, and GitHub Contents/Git Data API saves across all 21 tabs, Passphrase Vault (`create`/`lock`/`unlock`), Simple/Advanced mode, and `si`/`ta`/`en` language switch. Updated AI Assistant locked safety rules (`css/` and `.env` editable via Diff Review + `APPLY` + backup branch). Moved Admissions Google Form ID (`1FAIpQL...`), 8 entry IDs, and trilingual success message into Site Settings (`content/settings.json`) and Start Here / Information Needed checks. |
+| **STEP 3** | Public Site Bug Hunt | **not done** | Pending multi-viewport Playwright audit (`360px`–`1280px`) and repairs across all public pages. |
+| **STEP 4** | Advance the Site | **not done** | Pending performance, SEO (`robots.txt`, JSON-LD, trilingual titles/descriptions), accessibility, lightbox, print styles, and depth-safe `404.html` upgrades. |
+| **STEP 5** | Final Proof | **not done** | Pending final Self-Test + multi-viewport public audit and `TEST-REPORT.md`. |
+
+
 

@@ -1,149 +1,266 @@
+<!-- Website developed by [S.A.Chanuk Mithuja] -->
 <!DOCTYPE html>
-<html lang="si">
+<html lang="si" class="lang-si">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About Us — Mo/Pelwatta Navodya Secondary College</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="pelwatta-page" content="about" />
+  <title>පාසල පිළිබඳව — මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය</title>
+  <meta name="description" content="History, vision, mission, and campus location of Mo/Pelwatta Navodya Secondary College." />
+
   <meta property="og:type" content="website" />
   <meta property="og:title" content="About Us — Mo/Pelwatta Navodya Secondary College" />
-  <meta property="og:description" content="History, vision, mission and campus leadership of Mo/Pelwatta Navodya Secondary College." />
+  <meta property="og:description" content="History, vision, mission, and campus location of Mo/Pelwatta Navodya Secondary College." />
   <meta property="og:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="About Us — Mo/Pelwatta Navodya Secondary College" />
-  <meta name="twitter:description" content="History, vision, mission and campus leadership of Mo/Pelwatta Navodya Secondary College." />
+  <meta name="twitter:description" content="History, vision, mission, and campus location of Mo/Pelwatta Navodya Secondary College." />
   <meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
 
-<link rel="icon" href="images/crest.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;700;800&family=Noto+Sans+Tamil:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/crest.svg" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<div id="site-header"></div>
-<main id="main">
-  <div class="container breadcrumb" id="breadcrumb"></div>
-  <div class="container page-hero">
-    <h1 id="page-title"></h1>
-    <p id="page-intro"></p>
-  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <section class="section container">
-    <div class="card" style="padding:28px;">
-      <h2 id="history-title" style="margin-top:0;"></h2>
-      <p id="history-body" style="font-size:1.05rem; line-height:1.7; color:var(--text); margin:0;"></p>
+  <div id="site-header-root"></div>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="nav.home">මුල් පිටුව</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current" id="bc-current" data-i18n="nav.about">පාසල පිළිබඳව</span>
+      </nav>
     </div>
-  </section>
 
-  <section class="section container">
-    <div class="card-grid">
-      <div class="card" style="padding:24px; border-top:4px solid var(--gold);">
-        <div style="font-size:2rem; margin-bottom:10px;">👁️</div>
-        <h3 id="vision-title" style="color:var(--maroon); margin-top:0;"></h3>
-        <p id="vision-body" style="line-height:1.6; color:var(--text); margin:0;"></p>
+    <header class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="page-hero-badge" data-i18n="school.type">රජයේ පාසලකි</span>
+        <h1 class="page-hero-title" id="page-title" data-i18n="nav.about">පාසල පිළිබඳව</h1>
+        <p class="page-hero-subtitle" id="page-intro">පූරණය වෙමින් පවතී...</p>
       </div>
-      <div class="card" style="padding:24px; border-top:4px solid var(--maroon);">
-        <div style="font-size:2rem; margin-bottom:10px;">🎯</div>
-        <h3 id="mission-title" style="color:var(--maroon); margin-top:0;"></h3>
-        <p id="mission-body" style="line-height:1.6; color:var(--text); margin:0;"></p>
+    </header>
+
+    <section class="section container">
+      <div class="card" style="padding:1.75rem;">
+        <h2 id="history-title" class="section-heading-accent" style="margin-top:0;">පාසල් ඉතිහාසය</h2>
+        <p id="history-body" style="font-size:1.05rem; line-height:1.75; color:var(--text-main); margin:0;">තොරතුරු පූරණය වෙමින් පවතී...</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section container" id="principal-section">
-    <div class="card" style="padding:28px;">
-      <h2 id="principal-title" style="margin-top:0;"></h2>
-      <blockquote id="principal-body" style="border-left:4px solid var(--gold); padding-left:20px; color:var(--text); font-size:1.05rem; line-height:1.7; font-style:italic; margin:16px 0 0 0;"></blockquote>
-    </div>
-  </section>
-
-  <section class="section container" id="past-principals-section">
-    <div class="card" style="padding:28px;">
-      <h2 id="past-principals-title" style="margin-top:0;"></h2>
-      <div style="overflow-x:auto;">
-        <table style="width:100%; border-collapse:collapse; margin-top:16px;" id="past-principals-table"></table>
+    <section class="section container" style="padding-top:0;">
+      <div class="card-grid">
+        <div class="card" style="padding:1.5rem; border-top:4px solid var(--gold);">
+          <div style="font-size:2rem; margin-bottom:0.5rem;" aria-hidden="true">👁️</div>
+          <h3 id="vision-title" style="color:var(--maroon); margin-top:0; margin-bottom:0.5rem;">දැක්ම</h3>
+          <p id="vision-body" style="line-height:1.65; color:var(--text-main); margin:0;"></p>
+        </div>
+        <div class="card" style="padding:1.5rem; border-top:4px solid var(--maroon);">
+          <div style="font-size:2rem; margin-bottom:0.5rem;" aria-hidden="true">🎯</div>
+          <h3 id="mission-title" style="color:var(--maroon); margin-top:0; margin-bottom:0.5rem;">මෙහෙවර</h3>
+          <p id="mission-body" style="line-height:1.65; color:var(--text-main); margin:0;"></p>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section container" id="location-section">
-    <div class="card" style="padding:28px;">
-      <h2 id="location-title" style="margin-top:0;"></h2>
-      <div class="notice-box warn" id="map-note" style="margin-bottom:18px;"></div>
-      <div class="map-embed" id="map-embed-wrapper"><iframe id="map-iframe" loading="lazy" allowfullscreen title="School Map"></iframe></div>
-      <div class="map-actions" style="margin-top:18px;"><a class="btn" id="directions-btn" target="_blank" rel="noopener"></a></div>
-    </div>
-  </section>
-</main>
-<footer class="site-footer" id="site-footer"></footer>
-<script src="assets/app.js"></script>
-<script>
-function renderBody(page, common){
-  document.getElementById('breadcrumb').innerHTML = `<a href="index.html">${t(common.nav.home)}</a> / <span>${t(common.nav.about)}</span>`;
-  document.getElementById('page-title').textContent = t(common.nav.about);
-  document.getElementById('page-intro').textContent = t(page.intro);
-  document.getElementById('history-title').textContent = t(page.historyTitle);
-  document.getElementById('history-body').textContent = t(page.historyBody);
-  document.getElementById('vision-title').textContent = t(page.visionTitle);
-  document.getElementById('vision-body').textContent = t(page.visionBody);
-  document.getElementById('mission-title').textContent = t(page.missionTitle);
-  document.getElementById('mission-body').textContent = t(page.missionBody);
+    <section class="section container" id="principal-section" style="display:none; padding-top:0;">
+      <div class="card" style="padding:1.75rem;">
+        <h2 id="principal-title" class="section-heading-accent" style="margin-top:0;"></h2>
+        <div style="display:flex; gap:1.5rem; align-items:flex-start; flex-wrap:wrap; margin-top:1rem;">
+          <img src="images/silhouette-principal.svg" alt="Principal Silhouette" width="120" height="120" loading="lazy" style="width:120px; height:120px; border-radius:var(--radius-full); border:3px solid var(--gold); flex-shrink:0;" />
+          <blockquote id="principal-body" style="border-left:4px solid var(--gold); padding-left:1.25rem; color:var(--text-main); font-size:1.05rem; line-height:1.75; font-style:italic; margin:0; flex:1; min-width:220px;"></blockquote>
+        </div>
+      </div>
+    </section>
 
-  const pMsg = t(page.principalMsgBody);
-  const pSec = document.getElementById('principal-section');
-  if (pSec) {
-    if (!pMsg || !pMsg.trim()) {
-      pSec.style.display = 'none';
-    } else {
-      pSec.style.display = '';
-      document.getElementById('principal-title').textContent = t(page.principalMsgTitle);
-      document.getElementById('principal-body').textContent = pMsg;
-    }
-  }
+    <section class="section container" id="past-principals-section" style="display:none; padding-top:0;">
+      <div class="card" style="padding:1.75rem;">
+        <h2 id="past-principals-title" class="section-heading-accent" style="margin-top:0;"></h2>
+        <div class="table-container" style="margin-top:1rem;">
+          <table class="table" id="past-principals-table"></table>
+        </div>
+      </div>
+    </section>
 
-  const pastSec = document.getElementById('past-principals-section');
-  if (pastSec) {
-    if (!page.pastPrincipals || !Array.isArray(page.pastPrincipals) || !page.pastPrincipals.length) {
-      pastSec.style.display = 'none';
-    } else {
-      pastSec.style.display = '';
-      document.getElementById('past-principals-title').textContent = t(page.pastPrincipalsTitle);
-      document.getElementById('past-principals-table').innerHTML = page.pastPrincipals.map(p=>
-        `<tr style="border-bottom:1px solid var(--border)"><td style="padding:12px 10px;font-weight:700;width:160px;color:var(--maroon);">${p.years}</td><td style="padding:12px 10px;color:var(--text);">${p.name}</td></tr>`
-      ).join('');
-    }
-  }
+    <section class="section container" id="location-section" style="padding-top:0; padding-bottom:3rem;">
+      <div class="card" style="padding:1.75rem;">
+        <h2 id="location-title" class="section-heading-accent" style="margin-top:0;">පාසල් පිහිටීම</h2>
+        <div class="notice-box info" id="map-note" style="margin-bottom:1.15rem; display:none;"></div>
+        <div class="map-embed" id="map-embed-wrapper" style="display:none;">
+          <iframe id="map-iframe" loading="lazy" allowfullscreen title="School Location Map" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div style="margin-top:1.15rem;" id="directions-wrap">
+          <a class="btn-primary" id="directions-btn" target="_blank" rel="noopener noreferrer" style="display:none;"></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  document.getElementById('location-title').textContent = getLang()==='en'?'Campus Location':(getLang()==='ta'?'பாடசாலை அமைவிடம்':'පාසල් පිහිටීම');
-  const s = SITE.settings || {};
-  const mapEmbed = (s.googleMaps && s.googleMaps.embedUrl && s.googleMaps.embedUrl.startsWith('https://www.google.com/maps/embed')) ? s.googleMaps.embedUrl : (page.mapEmbedUrl && page.mapEmbedUrl.startsWith('https://www.google.com/maps/embed') ? page.mapEmbedUrl : '');
-  const dirUrl = (s.googleMaps && s.googleMaps.directionsUrl) || page.getDirectionsUrl || '';
-  
-  const mapFrame = document.getElementById('map-iframe');
-  const mapWrap = document.getElementById('map-embed-wrapper');
-  const mapNote = document.getElementById('map-note');
-  if (mapEmbed) {
-    mapFrame.src = mapEmbed;
-    mapWrap.style.display = '';
-    if (mapNote) mapNote.style.display = 'none';
-  } else {
-    mapWrap.style.display = 'none';
-    if (mapNote) {
-      mapNote.style.display = 'block';
-      mapNote.textContent = t(page.mapNote) || (getLang()==='en'?'School map location will be updated soon.':(getLang()==='ta'?'பாடசாலை வரைபட அமைவிடம் விரைவில் புதுப்பிக்கப்படும்.':'පාසලේ Google Maps සිතියම නුදුරේදීම යාවත්කාලීන කරනු ලැබේ.'));
-    }
-  }
-  const dirBtn = document.getElementById('directions-btn');
-  if (dirUrl) {
-    dirBtn.href = dirUrl;
-    dirBtn.style.display = '';
-    dirBtn.textContent = getLang()==='en'?'Get Directions':(getLang()==='ta'?'திசைகளைப் பெறுக':'ගමන් මාර්ගය බලන්න');
-  } else {
-    dirBtn.style.display = 'none';
-  }
-  dirBtn.textContent = getLang()==='en'?'🗺️ Get Directions on Google Maps':(getLang()==='ta'?'🗺️ வழிகளைப் பெறுக':'🗺️ ගූගල් සිතියමෙන් මාර්ගය බලන්න');
-}
-initPage('about', 'content/pages/about.json', renderBody);
-</script>
+  <div id="site-footer-root"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      let pageData = null;
+      let loadFailed = false;
+
+      function getLang() {
+        return (window.i18n && window.i18n.getLanguage) ? window.i18n.getLanguage() : 'si';
+      }
+
+      function renderBody() {
+        const el = window.Pelwatta.el;
+        const clearEl = window.Pelwatta.clearEl;
+        const pick = window.Pelwatta.pickText;
+        const lang = getLang();
+        const s = window.Pelwatta.getSettings ? window.Pelwatta.getSettings() : {};
+
+        const navLabel = lang === 'en' ? 'About Us' : (lang === 'ta' ? 'எங்களைப் பற்றி' : 'පාසල පිළිබඳව');
+        const pageTitleEl = document.getElementById('page-title');
+        const bcEl = document.getElementById('bc-current');
+        if (pageTitleEl) pageTitleEl.textContent = navLabel;
+        if (bcEl) bcEl.textContent = navLabel;
+
+        const introEl = document.getElementById('page-intro');
+        const historyBodyEl = document.getElementById('history-body');
+
+        if (!pageData) {
+          if (loadFailed) {
+            if (introEl) introEl.textContent = '';
+            if (historyBodyEl) {
+              historyBodyEl.textContent = lang === 'en'
+                ? 'School information could not be loaded right now. Please try again later.'
+                : (lang === 'ta' ? 'தற்போது தகவல்களை ஏற்ற முடியவில்லை.' : 'පාසල් තොරතුරු දැනට පූරණය කළ නොහැකි විය.');
+            }
+          }
+          return;
+        }
+
+        if (introEl) introEl.textContent = pick(pageData.intro, lang);
+        const hTitle = document.getElementById('history-title');
+        if (hTitle) hTitle.textContent = pick(pageData.historyTitle, lang);
+        if (historyBodyEl) historyBodyEl.textContent = pick(pageData.historyBody, lang);
+
+        const vTitle = document.getElementById('vision-title');
+        const vBody = document.getElementById('vision-body');
+        const mTitle = document.getElementById('mission-title');
+        const mBody = document.getElementById('mission-body');
+        if (vTitle) vTitle.textContent = pick(pageData.visionTitle, lang);
+        if (vBody) vBody.textContent = pick(pageData.visionBody, lang);
+        if (mTitle) mTitle.textContent = pick(pageData.missionTitle, lang);
+        if (mBody) mBody.textContent = pick(pageData.missionBody, lang);
+
+        // Principal Message (shown ONLY if filled)
+        const pMsg = pick(pageData.principalMsgBody, lang).trim();
+        const pSec = document.getElementById('principal-section');
+        if (pSec) {
+          if (!pMsg) {
+            pSec.style.display = 'none';
+          } else {
+            pSec.style.display = '';
+            const pt = document.getElementById('principal-title');
+            const pb = document.getElementById('principal-body');
+            if (pt) pt.textContent = pick(pageData.principalMsgTitle, lang);
+            if (pb) pb.textContent = pMsg;
+          }
+        }
+
+        // Past Principals Table (hidden when empty)
+        const pastSec = document.getElementById('past-principals-section');
+        const pastTable = document.getElementById('past-principals-table');
+        if (pastSec && pastTable) {
+          const list = Array.isArray(pageData.pastPrincipals) ? pageData.pastPrincipals.filter(p => p && (p.name || p.years)) : [];
+          if (!list.length) {
+            pastSec.style.display = 'none';
+          } else {
+            pastSec.style.display = '';
+            const ptEl = document.getElementById('past-principals-title');
+            if (ptEl) ptEl.textContent = pick(pageData.pastPrincipalsTitle, lang);
+            clearEl(pastTable);
+            const colYear = lang === 'en' ? 'Period' : (lang === 'ta' ? 'காலம்' : 'කාල සීමාව');
+            const colName = lang === 'en' ? 'Principal Name' : (lang === 'ta' ? 'அதிபரின் பெயர்' : 'විදුහල්පති නම');
+            pastTable.appendChild(
+              el('thead', null, el('tr', null, [el('th', null, colYear), el('th', null, colName)]))
+            );
+            const tbody = el('tbody');
+            list.forEach(p => {
+              tbody.appendChild(
+                el('tr', null, [
+                  el('td', { style: 'font-weight:700;color:var(--maroon);white-space:nowrap;' }, p.years || ''),
+                  el('td', null, pick(p.name, lang) || '')
+                ])
+              );
+            });
+            pastTable.appendChild(tbody);
+          }
+        }
+
+        // Location & Map
+        const locTitle = document.getElementById('location-title');
+        if (locTitle) locTitle.textContent = lang === 'en' ? 'Campus Location' : (lang === 'ta' ? 'பாடசாலை அமைவிடம்' : 'පාසල් පිහිටීම');
+
+        const mapEmbed = (s.googleMaps && typeof s.googleMaps.embedUrl === 'string' && s.googleMaps.embedUrl.startsWith('https://www.google.com/maps/embed'))
+          ? s.googleMaps.embedUrl
+          : ((pageData.mapEmbedUrl && pageData.mapEmbedUrl.startsWith('https://www.google.com/maps/embed')) ? pageData.mapEmbedUrl : '');
+        const dirUrl = (s.googleMaps && window.Pelwatta.isRealExternalUrl(s.googleMaps.directionsUrl) ? s.googleMaps.directionsUrl : '') ||
+                       (window.Pelwatta.isRealExternalUrl(pageData.getDirectionsUrl) ? pageData.getDirectionsUrl : '');
+
+        const mapFrame = document.getElementById('map-iframe');
+        const mapWrap = document.getElementById('map-embed-wrapper');
+        const mapNote = document.getElementById('map-note');
+        if (mapEmbed && mapFrame && mapWrap) {
+          mapFrame.src = mapEmbed;
+          mapWrap.style.display = 'block';
+          if (mapNote) mapNote.style.display = 'none';
+        } else {
+          if (mapWrap) mapWrap.style.display = 'none';
+          if (mapNote) {
+            mapNote.style.display = 'block';
+            mapNote.textContent = pick(pageData.mapNote, lang) ||
+              (lang === 'en' ? 'School map embed will appear here once added in Site Settings.' : (lang === 'ta' ? 'வரைபடம் விரைவில் புதுப்பிக்கப்படும்.' : 'පාසලේ Google Maps සිතියම Site Settings හරහා එක් කළ පසු මෙහි දිස්වනු ඇත.'));
+          }
+        }
+
+        const dirBtn = document.getElementById('directions-btn');
+        if (dirBtn) {
+          if (dirUrl) {
+            dirBtn.href = dirUrl;
+            dirBtn.style.display = 'inline-flex';
+            dirBtn.textContent = lang === 'en' ? '🗺️ Get Directions on Google Maps' : (lang === 'ta' ? '🗺️ Google Maps மூலம் வழிகளைப் பெறுக' : '🗺️ ගූගල් සිතියමෙන් මාර්ගය බලන්න');
+          } else {
+            dirBtn.style.display = 'none';
+          }
+        }
+      }
+
+      async function loadPage() {
+        try {
+          const res = await window.Pelwatta.fetchWithTimeout('content/pages/about.json?_v=1.0', null, 9500);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          pageData = await res.json();
+        } catch (e) {
+          loadFailed = true;
+        }
+        renderBody();
+      }
+
+      setTimeout(() => {
+        if (!pageData && !loadFailed) {
+          loadFailed = true;
+          renderBody();
+        }
+      }, 10000);
+
+      if (window.i18n && window.i18n.onLanguageChange) window.i18n.onLanguageChange(renderBody);
+      window.addEventListener('languageChanged', renderBody);
+      window.addEventListener('settingsLoaded', renderBody);
+
+      loadPage();
+    })();
+  </script>
 </body>
 </html>

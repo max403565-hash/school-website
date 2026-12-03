@@ -1,103 +1,115 @@
+<!-- Website developed by [S.A.Chanuk Mithuja] -->
 <!DOCTYPE html>
 <html lang="si" class="lang-si">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Student Life | ශිෂ්‍ය ජීවිතය - Mo/Pelwatta Navodya Secondary College</title>
-  <meta name="description" content="Explore clubs, societies, sports, prefects guild, and student leadership at Mo/Pelwatta Navodya Secondary College." />
-  
+  <meta name="pelwatta-page" content="student-life" />
+  <title>ශිෂ්‍ය ජීවිතය — මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය</title>
+  <meta name="description" content="Explore clubs, societies, sports teams, and student leadership at Mo/Pelwatta Navodya Secondary College." />
+
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Student Life - Mo/Pelwatta Navodya Secondary College" />
-  <meta property="og:description" content="Explore clubs, societies, sports, prefects guild, and student leadership at Mo/Pelwatta Navodya Secondary College." />
+  <meta property="og:title" content="Student Life — Mo/Pelwatta Navodya Secondary College" />
+  <meta property="og:description" content="Explore clubs, societies, sports, prefects guild, and student leadership." />
   <meta property="og:image" content="https://max403565-hash.github.io/school-website/images/sports-meet.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/sports-meet.jpg" />
-
 
   <link rel="icon" type="image/svg+xml" href="images/crest.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Header Root -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <div id="site-header-root"></div>
 
-  <!-- Page Banner -->
-  <section class="page-banner">
+  <main id="main">
     <div class="container">
-      <h1 class="page-title" data-i18n="nav.studentLife">ශිෂ්‍ය ජීවිතය</h1>
-      <p class="page-subtitle" id="page-subtitle"></p>
-      <div class="breadcrumbs">
-        <a href="index.html" data-i18n="nav.home">Home</a> &gt; <span data-i18n="nav.studentLife">Student Life</span>
-      </div>
-    </div>
-  </section>
-
-  <main class="container" style="padding: 3.5rem 1rem;">
-    <!-- Sports Section -->
-    <div style="margin-bottom: 4rem;">
-      <div class="section-header" style="text-align: left;">
-        <span class="section-badge" id="sports-badge"></span>
-        <h2 class="section-title" id="sports-title"></h2>
-        <p class="section-subtitle" style="margin-left: 0;" id="sports-desc"></p>
-      </div>
-
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.5rem;" id="sports-grid"></div>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="nav.home">මුල් පිටුව</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current" data-i18n="nav.studentLife">ශිෂ්‍ය ජීවිතය</span>
+      </nav>
     </div>
 
-    <!-- Clubs and Societies Section -->
-    <div style="margin-bottom: 4rem;">
-      <div class="section-header" style="text-align: left;">
-        <span class="section-badge" id="clubs-badge"></span>
-        <h2 class="section-title" id="clubs-title"></h2>
-        <p class="section-subtitle" style="margin-left: 0;" id="clubs-desc"></p>
+    <header class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="page-hero-badge" data-i18n="school.type">රජයේ පාසලකි</span>
+        <h1 class="page-hero-title" data-i18n="nav.studentLife">ශිෂ්‍ය ජීවිතය</h1>
+        <p class="page-hero-subtitle" id="page-subtitle">පූරණය වෙමින් පවතී...</p>
       </div>
+    </header>
 
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.5rem;" id="clubs-grid"></div>
-    </div>
+    <div class="container" style="padding-top: var(--space-8); padding-bottom: var(--space-16);">
+      <section style="margin-bottom: 3.5rem;">
+        <div class="section-header" style="text-align: left;">
+          <span class="section-badge" id="sports-badge"></span>
+          <h2 class="section-title" id="sports-title"></h2>
+          <p class="section-subtitle" style="margin-left: 0;" id="sports-desc"></p>
+        </div>
+        <div class="card-grid" id="sports-grid">
+          <div class="muted" id="sl-loading">තොරතුරු පූරණය වෙමින් පවතී...</div>
+        </div>
+      </section>
 
-    <!-- Prefects Guild -->
-    <div>
-      <div class="section-header" style="text-align: left;">
-        <span class="section-badge" id="prefects-badge"></span>
-        <h2 class="section-title" id="prefects-title"></h2>
-      </div>
+      <section style="margin-bottom: 3.5rem;">
+        <div class="section-header" style="text-align: left;">
+          <span class="section-badge" id="clubs-badge"></span>
+          <h2 class="section-title" id="clubs-title"></h2>
+          <p class="section-subtitle" style="margin-left: 0;" id="clubs-desc"></p>
+        </div>
+        <div class="card-grid" id="clubs-grid"></div>
+      </section>
 
-      <div class="card" style="border-left: 4px solid var(--gold); padding:24px;">
-        <p style="font-size: 1.05rem; line-height: 1.8; color: var(--navy); margin:0;" id="prefects-body"></p>
-      </div>
+      <section>
+        <div class="section-header" style="text-align: left;">
+          <span class="section-badge" id="prefects-badge"></span>
+          <h2 class="section-title" id="prefects-title"></h2>
+        </div>
+        <div class="card" style="border-left: 4px solid var(--gold); padding: 1.5rem;">
+          <p style="font-size: 1.05rem; line-height: 1.8; color: var(--navy); margin: 0;" id="prefects-body"></p>
+        </div>
+      </section>
     </div>
   </main>
 
-  <!-- Footer Root -->
   <div id="site-footer-root"></div>
 
-  <!-- Scripts -->
   <script src="js/i18n.js"></script>
   <script src="js/common.js"></script>
   <script>
     (function () {
-      let slData = null;
+      'use strict';
 
-      async function loadData() {
-        if (window.i18n && window.i18n.fetchJSON) {
-          slData = await window.i18n.fetchJSON('content/student-life.json');
-        } else {
-          try {
-            const res = await fetch('content/student-life.json');
-            slData = await res.json();
-          } catch (e) {}
-        }
-        renderContent();
+      let slData = null;
+      let loadFailed = false;
+
+      function getLang() {
+        return (window.i18n && window.i18n.getLanguage) ? window.i18n.getLanguage() : 'si';
       }
 
       function renderContent() {
-        if (!slData) return;
-        const lang = window.i18n ? window.i18n.getLanguage() : 'si';
-        const pick = window.i18n ? window.i18n.pickLang : (o => (o && o[lang]) || '');
+        const el = window.Pelwatta.el;
+        const clearEl = window.Pelwatta.clearEl;
+        const pick = window.Pelwatta.pickText;
+        const lang = getLang();
 
-        if (slData.subtitle) {
-          document.getElementById('page-subtitle').textContent = pick(slData.subtitle, lang);
+        const sportsGrid = document.getElementById('sports-grid');
+        if (!slData) {
+          if (loadFailed && sportsGrid) {
+            clearEl(sportsGrid);
+            const sub = document.getElementById('page-subtitle');
+            if (sub) sub.textContent = '';
+            sportsGrid.appendChild(
+              el('div', { class: 'muted' },
+                lang === 'en' ? 'Student life information could not be loaded right now.' : (lang === 'ta' ? 'மாணவர் வாழ்க்கை விபரங்களை ஏற்ற முடியவில்லை.' : 'ශිෂ්‍ය ජීවිත තොරතුරු දැනට පූරණය කළ නොහැකි විය.')
+              )
+            );
+          }
+          return;
         }
+
+        if (slData.subtitle) document.getElementById('page-subtitle').textContent = pick(slData.subtitle, lang);
         if (slData.sportsHeader) {
           document.getElementById('sports-badge').textContent = pick(slData.sportsHeader.badge, lang);
           document.getElementById('sports-title').textContent = pick(slData.sportsHeader.title, lang);
@@ -114,34 +126,52 @@
           document.getElementById('prefects-body').textContent = pick(slData.prefectsHeader.body, lang);
         }
 
-        const sportsGrid = document.getElementById('sports-grid');
-        sportsGrid.innerHTML = (slData.sports || []).map(sp => `
-          <div class="card" style="border-top: 3px solid var(--primary); padding:20px;">
-            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin: 0 0 0.5rem 0;">
-              ${pick(sp.name, lang)}
-            </h3>
-            <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin:0;">
-              ${pick(sp.desc, lang)}
-            </p>
-          </div>
-        `).join('');
+        if (sportsGrid) {
+          clearEl(sportsGrid);
+          (slData.sports || []).forEach(sp => {
+            sportsGrid.appendChild(
+              el('div', { class: 'card', style: 'border-top:3px solid var(--primary);padding:1.25rem;' }, [
+                el('h3', { style: 'font-size:1.1rem;font-weight:700;color:var(--navy);margin:0 0 0.5rem;' }, pick(sp.name, lang)),
+                el('p', { style: 'font-size:0.9rem;color:var(--color-gray-600);line-height:1.6;margin:0;' }, pick(sp.desc, lang))
+              ])
+            );
+          });
+        }
 
         const clubsGrid = document.getElementById('clubs-grid');
-        clubsGrid.innerHTML = (slData.clubs || []).map(cl => `
-          <div class="card" style="border-top: 3px solid var(--gold); padding:20px;">
-            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin: 0 0 0.5rem 0;">
-              ${pick(cl.name, lang)}
-            </h3>
-            <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin:0;">
-              ${pick(cl.desc, lang)}
-            </p>
-          </div>
-        `).join('');
+        if (clubsGrid) {
+          clearEl(clubsGrid);
+          (slData.clubs || []).forEach(cl => {
+            clubsGrid.appendChild(
+              el('div', { class: 'card', style: 'border-top:3px solid var(--gold);padding:1.25rem;' }, [
+                el('h3', { style: 'font-size:1.1rem;font-weight:700;color:var(--navy);margin:0 0 0.5rem;' }, pick(cl.name, lang)),
+                el('p', { style: 'font-size:0.9rem;color:var(--color-gray-600);line-height:1.6;margin:0;' }, pick(cl.desc, lang))
+              ])
+            );
+          });
+        }
       }
 
-      if (window.i18n && window.i18n.onLanguageChange) {
-        window.i18n.onLanguageChange(renderContent);
+      async function loadData() {
+        try {
+          const res = await window.Pelwatta.fetchWithTimeout('content/student-life.json?_v=1.0', null, 9500);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          slData = await res.json();
+        } catch (e) {
+          loadFailed = true;
+        }
+        renderContent();
       }
+
+      setTimeout(() => {
+        if (!slData && !loadFailed) {
+          loadFailed = true;
+          renderContent();
+        }
+      }, 10000);
+
+      if (window.i18n && window.i18n.onLanguageChange) window.i18n.onLanguageChange(renderContent);
+      window.addEventListener('languageChanged', renderContent);
 
       loadData();
     })();

@@ -1,93 +1,117 @@
+<!-- Website developed by [S.A.Chanuk Mithuja] -->
 <!DOCTYPE html>
 <html lang="si" class="lang-si">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Use | භාවිත නියමයන් - Mo/Pelwatta Navodya Secondary College</title>
+  <meta name="pelwatta-page" content="terms" />
+  <title>භාවිත නියමයන් — මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය</title>
   <meta name="description" content="Terms of use and disclaimer for the official school website." />
-  
+
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Terms of Use - Mo/Pelwatta Navodya Secondary College" />
+  <meta property="og:title" content="Terms of Use — Mo/Pelwatta Navodya Secondary College" />
   <meta property="og:description" content="Terms of use and disclaimer for the official school website." />
   <meta property="og:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
 
-
   <link rel="icon" type="image/svg+xml" href="images/crest.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Header Root -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <div id="site-header-root"></div>
 
-  <!-- Page Banner -->
-  <section class="page-banner">
+  <main id="main">
     <div class="container">
-      <h1 class="page-title" data-i18n="footer.terms">භාවිත නියමයන්</h1>
-      <p class="page-subtitle" id="terms-subtitle"></p>
-      <div class="breadcrumbs">
-        <a href="index.html" data-i18n="nav.home">Home</a> &gt; <span data-i18n="footer.terms">Terms of Use</span>
-      </div>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="nav.home">මුල් පිටුව</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current" data-i18n="footer.terms">භාවිත නියමයන්</span>
+      </nav>
     </div>
-  </section>
 
-  <main class="container" style="padding: 3.5rem 1rem; max-width: 860px;">
-    <div class="card" style="padding: 2.5rem 2rem; font-size: 1.05rem; line-height: 1.8; color: var(--navy);">
-      <h2 style="font-size: 1.4rem; font-weight: 700; margin-top:0; margin-bottom: 1rem; color: var(--navy);" id="terms-title"></h2>
-      <p id="terms-body" style="margin-bottom: 2rem; color:var(--text); line-height:1.7;"></p>
+    <header class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="page-hero-badge" data-i18n="school.type">රජයේ පාසලකි</span>
+        <h1 class="page-hero-title" data-i18n="footer.terms">භාවිත නියමයන්</h1>
+        <p class="page-hero-subtitle" id="terms-subtitle">පූරණය වෙමින් පවතී...</p>
+      </div>
+    </header>
 
-      <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--navy);" id="ip-title"></h3>
-      <p style="font-size: 0.95rem; color: var(--text-muted); line-height: 1.7; margin:0;" id="ip-desc"></p>
+    <div class="container" style="padding-top: var(--space-8); padding-bottom: var(--space-16); max-width: 860px;">
+      <div class="card" style="padding: 2rem; font-size: 1.05rem; line-height: 1.8; color: var(--navy);">
+        <h2 style="font-size: 1.35rem; font-weight: 700; margin: 0 0 1rem; color: var(--navy);" id="terms-title"></h2>
+        <p id="terms-body" style="margin: 0 0 1.75rem; color: var(--text-main); line-height: 1.75;">තොරතුරු පූරණය වෙමින් පවතී...</p>
+
+        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--navy);" id="ip-title"></h3>
+        <p style="font-size: 0.95rem; color: var(--color-gray-600); line-height: 1.75; margin: 0;" id="ip-desc"></p>
+      </div>
     </div>
   </main>
 
-  <!-- Footer Root -->
   <div id="site-footer-root"></div>
 
-  <!-- Scripts -->
   <script src="js/i18n.js"></script>
   <script src="js/common.js"></script>
   <script>
     (function () {
-      let legalData = null;
+      'use strict';
 
-      async function loadData() {
-        try {
-          if (window.i18n && window.i18n.fetchJSON) {
-            legalData = await window.i18n.fetchJSON('content/legal.json');
-          } else {
-            const res = await fetch('content/legal.json');
-            legalData = await res.json();
-          }
-          renderContent();
-        } catch (e) {
-          console.error("Failed to load legal content:", e);
-        }
+      let legalData = null;
+      let loadFailed = false;
+
+      function getLang() {
+        return (window.i18n && window.i18n.getLanguage) ? window.i18n.getLanguage() : 'si';
       }
 
       function renderContent() {
-        if (!legalData || !legalData.termsOfUse) return;
-        const lang = window.i18n ? window.i18n.getLanguage() : 'si';
-        const pick = window.i18n ? window.i18n.pickLang : (o => (o && o[lang]) || '');
-        const tObj = legalData.termsOfUse;
+        const pick = window.Pelwatta.pickText;
+        const lang = getLang();
 
-        if (tObj.subtitle) {
-          document.getElementById('terms-subtitle').textContent = pick(tObj.subtitle, lang);
+        if (!legalData || !legalData.termsOfUse) {
+          if (loadFailed) {
+            const sub = document.getElementById('terms-subtitle');
+            const body = document.getElementById('terms-body');
+            if (sub) sub.textContent = '';
+            if (body) {
+              body.textContent = lang === 'en'
+                ? 'Terms of use details could not be loaded right now.'
+                : (lang === 'ta' ? 'பயன்பாட்டு விதிமுறைகளை ஏற்ற முடியவில்லை.' : 'භාවිත නියමයන් දැනට පූරණය කළ නොහැකි විය.');
+            }
+          }
+          return;
         }
+
+        const tObj = legalData.termsOfUse;
+        if (tObj.subtitle) document.getElementById('terms-subtitle').textContent = pick(tObj.subtitle, lang);
         document.getElementById('terms-title').textContent = pick(tObj.title, lang);
         document.getElementById('terms-body').textContent = pick(tObj.body, lang);
-        if (tObj.ipTitle) {
-          document.getElementById('ip-title').textContent = pick(tObj.ipTitle, lang);
-        }
-        if (tObj.ipDesc) {
-          document.getElementById('ip-desc').textContent = pick(tObj.ipDesc, lang);
-        }
+        if (tObj.ipTitle) document.getElementById('ip-title').textContent = pick(tObj.ipTitle, lang);
+        if (tObj.ipDesc) document.getElementById('ip-desc').textContent = pick(tObj.ipDesc, lang);
       }
 
-      if (window.i18n && window.i18n.onLanguageChange) {
-        window.i18n.onLanguageChange(renderContent);
+      async function loadData() {
+        try {
+          const res = await window.Pelwatta.fetchWithTimeout('content/legal.json?_v=1.0', null, 9500);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          legalData = await res.json();
+        } catch (e) {
+          loadFailed = true;
+        }
+        renderContent();
       }
+
+      setTimeout(() => {
+        if (!legalData && !loadFailed) {
+          loadFailed = true;
+          renderContent();
+        }
+      }, 10000);
+
+      if (window.i18n && window.i18n.onLanguageChange) window.i18n.onLanguageChange(renderContent);
+      window.addEventListener('languageChanged', renderContent);
 
       loadData();
     })();

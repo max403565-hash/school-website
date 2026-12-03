@@ -333,25 +333,25 @@
         {
           "id": "admissions_google_form",
           "title": {
-            "si": "ඇතුළත් වීමේ විමසීම් සඳහා Google Form සබැඳිය",
-            "en": "Admissions Google Form URL for Parents",
-            "ta": "மாணவர் சேர்க்கைக்கான Google Form இணைப்பு"
+            "si": "ඇතුළත් වීමේ Google Form පොදු ID එක",
+            "en": "Admissions Public Google Form ID & Entry IDs",
+            "ta": "மாணவர் சேர்க்கை Google Form பொது ID"
           },
           "description": {
-            "si": "1 ශ්‍රේණිය සහ 6 ශ්‍රේණිය ඇතුළත් වීම් සඳහා පාසල විසින් සකසන ලද නිල Google Form සබැඳිය.",
-            "en": "Direct Google Form link configured for online admission inquiries and document verification.",
-            "ta": "மாணவர் சேர்க்கை விண்ணப்பங்களுக்கான உத்தியோகபூர்வ Google Form இணைப்பு."
+            "si": "Site Settings හි ඇති පොදු පෝරම සබැඳියේ ID එක (1FAIpQL... ලෙස ආරම්භ වේ, edit URL හි ID එක නොවේ).",
+            "en": "Use the ID from the public form link (starts with 1FAIpQL...), NOT the ID from the edit URL. Managed in Site Settings.",
+            "ta": "பொதுப் படிவ இணைப்பிலிருந்து (1FAIpQL... எனத் தொடங்கும்) ID-ஐப் பயன்படுத்தவும், edit URL-இல் உள்ள ID-ஐ அல்ல."
           },
           "example": {
-            "si": "https://docs.google.com/forms/d/e/1FAIpQLSc.../viewform",
-            "en": "https://docs.google.com/forms/d/e/1FAIpQLSc.../viewform",
-            "ta": "https://docs.google.com/forms/d/e/1FAIpQLSc.../viewform"
+            "si": "1FAIpQLSdgIyw0gj49Ljrr36KQYWYjjR0Zxa5L6gwgTSXRRwAbnwbdgA",
+            "en": "1FAIpQLSdgIyw0gj49Ljrr36KQYWYjjR0Zxa5L6gwgTSXRRwAbnwbdgA",
+            "ta": "1FAIpQLSdgIyw0gj49Ljrr36KQYWYjjR0Zxa5L6gwgTSXRRwAbnwbdgA"
           },
           "type": "text",
           "priority": "high",
           "content_check": {
-            "file": "admissions.json",
-            "path": "googleFormUrl"
+            "file": "settings.json",
+            "path": "admissionsForm.formId"
           }
         }
       ]
@@ -433,7 +433,7 @@
           "type": "document",
           "priority": "high",
           "content_check": {
-            "file": "downloads.json",
+            "file": "downloads/index.json",
             "path": "downloadsCount"
           }
         }

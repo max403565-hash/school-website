@@ -19,10 +19,7 @@
     }
   ],
   "resultsTitle": {"si": "විභාග ප්‍රතිඵල හා ජයග්‍රහණ", "ta": "தேர்வு முடிவுகள் மற்றும் சாதனைகள்", "en": "Examination Results & Achievements"},
-  "results": [
-    {"year": "2025", "text": {"si": "සාමාන්‍ය පෙළ සමත් ප්‍රතිශතය 94%ක් විය.", "ta": "சாதாரணத் தர சித்தி விகிதம் 94% ஆக இருந்தது.", "en": "O/L pass rate reached 94%."}},
-    {"year": "2024", "text": {"si": "විද්‍යා ධාරාවෙන් සිසුන් 12 දෙනෙකු විශ්ව විද්‍යාල ප්‍රවේශය ලබා ගත්හ.", "ta": "விஞ்ஞானப் பிரிவில் 12 மாணவர்கள் பல்கலைக்கழக நுழைவைப் பெற்றனர்.", "en": "12 students from the Science stream secured university entrance."}}
-  ],
+  "results": [],
   "downloadsTitle": {"si": "බාගත කිරීම් සහ විභාග කාලසටහන්", "ta": "பதிவிறக்கங்கள் மற்றும் பரீட்சை அட்டவணைகள்", "en": "Downloads & Exam Timetables"},
   "downloads": [
     {"label": {"si": "2026 වාර්ෂික පාසල් අධ්‍යයන දින දර්ශනය", "ta": "2026 வருடாந்த பாடசாலை கல்வி நாட்காட்டி", "en": "Annual School Academic Calendar 2026"}, "file": "downloads/academic-calendar-2026.pdf"},

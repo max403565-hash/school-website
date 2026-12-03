@@ -48,7 +48,7 @@
       "type": "gallery",
       "images": [
         {
-          "src": "images/hero-1.jpg",
+          "src": "images/sports-meet.jpg",
           "alt": {
             "si": "ක්‍රීඩා උළෙල",
             "ta": "விளையாட்டுப் போட்டி",
@@ -61,7 +61,7 @@
           }
         },
         {
-          "src": "images/hero-2.jpg",
+          "src": "images/cultural-ceremony.jpg",
           "alt": {
             "si": "ත්‍යාග ප්‍රදානෝත්සවය",
             "ta": "பரிசளிப்பு விழா",
@@ -74,7 +74,7 @@
           }
         },
         {
-          "src": "images/hero-3.jpg",
+          "src": "images/science-lab.jpg",
           "alt": {
             "si": "විද්‍යාගාර අංශය",
             "ta": "விஞ்ஞான ஆய்வகம்",
@@ -107,7 +107,7 @@
             "ta": "நவீன ஆய்வக வசதிகளுடன் கூடிய கல்வி வழிகாட்டல்.",
             "en": "Comprehensive theoretical and practical laboratory-based education."
           },
-          "image": "images/hero-3.jpg"
+          "image": "images/science-lab.jpg"
         },
         {
           "title": {
@@ -167,7 +167,7 @@
             "ta": "பாடசாலை இணைப்பாடவிதான கையேடு (PDF)",
             "en": "Co-curricular Handbook & Guidelines (PDF Download)"
           },
-          "href": "downloads/sample-guide.pdf"
+          "href": "downloads/grade-1-application-guide-2026.pdf"
         },
         {
           "label": {

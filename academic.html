@@ -1,9 +1,13 @@
+<!-- Website developed by [S.A.Chanuk Mithuja] -->
 <!DOCTYPE html>
-<html lang="si">
+<html lang="si" class="lang-si">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Academic Streams — Mo/Pelwatta Navodya Secondary College</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="pelwatta-page" content="academic" />
+  <title>අධ්‍යයන අංශය — මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය</title>
+  <meta name="description" content="Secondary education streams: Primary, O/L, Science, Mathematics, Commerce, Arts, and Technology." />
+
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Academic Streams — Mo/Pelwatta Navodya Secondary College" />
   <meta property="og:description" content="Secondary education streams: Science, Mathematics, Commerce, Arts, and Technology." />
@@ -13,74 +17,182 @@
   <meta name="twitter:description" content="Secondary education streams: Science, Mathematics, Commerce, Arts, and Technology." />
   <meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/science-lab.jpg" />
 
-<link rel="icon" href="images/crest.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;700;800&family=Noto+Sans+Tamil:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/crest.svg" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<div id="site-header"></div>
-<main id="main">
-  <div class="container breadcrumb" id="breadcrumb"></div>
-  <div class="container page-hero">
-    <h1 id="page-title"></h1>
-    <p id="page-intro"></p>
-  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <section class="section container">
-    <div class="card-grid" id="sections-grid"></div>
-  </section>
+  <div id="site-header-root"></div>
 
-  <section class="section container">
-    <h2 id="results-title"></h2>
-    <div id="results-list" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:16px;"></div>
-  </section>
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="nav.home">මුල් පිටුව</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current" id="bc-current" data-i18n="nav.academics">අධ්‍යයන අංශය</span>
+      </nav>
+    </div>
 
-  <section class="section container">
-    <h2 id="downloads-title"></h2>
-    <div id="downloads-list" style="display:flex; flex-direction:column; gap:12px;"></div>
-  </section>
-</main>
-<footer class="site-footer" id="site-footer"></footer>
-<script src="assets/app.js"></script>
-<script>
-function renderBody(page, common){
-  const lang = getLang();
-  document.getElementById('breadcrumb').innerHTML = `<a href="index.html">${t(common.nav.home)}</a> / <span>${t(common.nav.academic)}</span>`;
-  document.getElementById('page-title').textContent = t(common.nav.academic);
-  document.getElementById('page-intro').textContent = t(page.intro);
-
-  document.getElementById('sections-grid').innerHTML = page.sections.map(s =>
-    `<div class="card">
-      <div class="body">
-        <h3 style="color:var(--maroon); font-size:1.2rem; margin-top:0;">${t(s.title)}</h3>
-        <p style="color:var(--text); line-height:1.6; margin:0;">${t(s.body)}</p>
+    <header class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="page-hero-badge" data-i18n="school.type">රජයේ පාසලකි</span>
+        <h1 class="page-hero-title" id="page-title" data-i18n="nav.academics">අධ්‍යයන අංශය</h1>
+        <p class="page-hero-subtitle" id="page-intro">පූරණය වෙමින් පවතී...</p>
       </div>
-    </div>`
-  ).join('');
+    </header>
 
-  document.getElementById('results-title').textContent = t(page.resultsTitle);
-  document.getElementById('results-list').innerHTML = page.results.map(r =>
-    `<div class="card" style="padding:20px; border-left:4px solid var(--gold);">
-      <div style="font-weight:800; font-size:1.3rem; color:var(--maroon); margin-bottom:6px;">${r.year}</div>
-      <p style="margin:0; color:var(--text);">${t(r.text)}</p>
-    </div>`
-  ).join('');
-
-  const dlLabel = lang === 'en' ? 'Download' : (lang === 'ta' ? 'பதிவிறக்கு' : 'බාගත කරන්න');
-  document.getElementById('downloads-title').textContent = t(page.downloadsTitle);
-  document.getElementById('downloads-list').innerHTML = page.downloads.map(d =>
-    `<div class="card" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; padding:16px 20px; gap:12px;">
-      <div style="display:flex; align-items:center; gap:12px;">
-        <span style="font-size:1.5rem;">📄</span>
-        <strong style="color:var(--maroon);">${t(d.label)}</strong>
+    <section class="section container">
+      <div class="card-grid" id="sections-grid">
+        <div class="muted" id="academic-loading">අධ්‍යයන තොරතුරු පූරණය වෙමින් පවතී...</div>
       </div>
-      <a href="${d.file}" download class="btn" style="padding:8px 16px; font-size:0.85rem;">⬇️ ${dlLabel}</a>
-    </div>`
-  ).join('');
-}
-initPage('academic', 'content/pages/academic.json', renderBody);
-</script>
+    </section>
+
+    <section class="section container" id="results-section" style="display:none; padding-top:0;">
+      <h2 id="results-title" class="section-heading-accent"></h2>
+      <div class="card-grid" id="results-list"></div>
+    </section>
+
+    <section class="section container" id="downloads-section" style="padding-top:0; padding-bottom:3rem;">
+      <h2 id="downloads-title" class="section-heading-accent">බාගත කිරීම්</h2>
+      <div id="downloads-list" style="display:flex; flex-direction:column; gap:12px;"></div>
+    </section>
+  </main>
+
+  <div id="site-footer-root"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      let pageData = null;
+      let loadFailed = false;
+
+      function getLang() {
+        return (window.i18n && window.i18n.getLanguage) ? window.i18n.getLanguage() : 'si';
+      }
+
+      function renderBody() {
+        const el = window.Pelwatta.el;
+        const clearEl = window.Pelwatta.clearEl;
+        const pick = window.Pelwatta.pickText;
+        const cleanRelPath = window.Pelwatta.cleanRelPath;
+        const lang = getLang();
+
+        const titleLabel = lang === 'en' ? 'Academic Streams' : (lang === 'ta' ? 'கல்விப் பிரிவு' : 'අධ්‍යයන අංශය');
+        const titleEl = document.getElementById('page-title');
+        const bcEl = document.getElementById('bc-current');
+        if (titleEl) titleEl.textContent = titleLabel;
+        if (bcEl) bcEl.textContent = titleLabel;
+
+        const introEl = document.getElementById('page-intro');
+        const sectionsGrid = document.getElementById('sections-grid');
+
+        if (!pageData) {
+          if (loadFailed && sectionsGrid) {
+            if (introEl) introEl.textContent = '';
+            clearEl(sectionsGrid);
+            sectionsGrid.appendChild(
+              el('div', { class: 'muted' },
+                lang === 'en' ? 'Academic information could not be loaded right now.' : (lang === 'ta' ? 'கல்வி தகவல்களை ஏற்ற முடியவில்லை.' : 'අධ්‍යයන තොරතුරු දැනට පූරණය කළ නොහැකි විය.')
+              )
+            );
+          }
+          return;
+        }
+
+        if (introEl) introEl.textContent = pick(pageData.intro, lang);
+
+        if (sectionsGrid) {
+          clearEl(sectionsGrid);
+          (pageData.sections || []).forEach(sec => {
+            sectionsGrid.appendChild(
+              el('div', { class: 'card' },
+                el('div', { class: 'body' }, [
+                  el('h3', { style: 'color:var(--maroon);font-size:1.15rem;margin-top:0;margin-bottom:0.5rem;' }, pick(sec.title, lang)),
+                  el('p', { style: 'color:var(--text-main);line-height:1.65;margin:0;' }, pick(sec.body, lang))
+                ])
+              )
+            );
+          });
+        }
+
+        // Results Section (HIDDEN if no verified results saved)
+        const resultsSec = document.getElementById('results-section');
+        const resultsList = document.getElementById('results-list');
+        const resultsArr = Array.isArray(pageData.results) ? pageData.results.filter(r => r && (r.year || pick(r.text, lang))) : [];
+        if (resultsSec && resultsList) {
+          if (!resultsArr.length) {
+            resultsSec.style.display = 'none';
+          } else {
+            resultsSec.style.display = '';
+            const rt = document.getElementById('results-title');
+            if (rt) rt.textContent = pick(pageData.resultsTitle, lang);
+            clearEl(resultsList);
+            resultsArr.forEach(r => {
+              resultsList.appendChild(
+                el('div', { class: 'card', style: 'padding:1.25rem;border-left:4px solid var(--gold);' }, [
+                  el('div', { style: 'font-weight:800;font-size:1.25rem;color:var(--maroon);margin-bottom:0.35rem;' }, String(r.year || '')),
+                  el('p', { style: 'margin:0;color:var(--text-main);line-height:1.6;' }, pick(r.text, lang))
+                ])
+              );
+            });
+          }
+        }
+
+        // Downloads
+        const dlSec = document.getElementById('downloads-section');
+        const dlTitle = document.getElementById('downloads-title');
+        const dlList = document.getElementById('downloads-list');
+        const dlArr = Array.isArray(pageData.downloads) ? pageData.downloads : [];
+        if (dlSec && dlList) {
+          if (!dlArr.length) {
+            dlSec.style.display = 'none';
+          } else {
+            dlSec.style.display = '';
+            if (dlTitle) dlTitle.textContent = pick(pageData.downloadsTitle, lang);
+            clearEl(dlList);
+            const dlLabel = lang === 'en' ? 'Download PDF' : (lang === 'ta' ? 'பதிவிறக்கு' : 'බාගත කරන්න');
+            dlArr.forEach(d => {
+              dlList.appendChild(
+                el('div', { class: 'card', style: 'display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:1rem 1.25rem;gap:0.75rem;' }, [
+                  el('div', { style: 'display:flex;align-items:center;gap:0.75rem;' }, [
+                    el('span', { style: 'font-size:1.4rem;', 'aria-hidden': 'true' }, '📄'),
+                    el('strong', { style: 'color:var(--maroon);' }, pick(d.label, lang))
+                  ]),
+                  el('a', { href: cleanRelPath(d.file || ''), download: '', class: 'btn-primary', style: 'padding:0.45rem 1rem;font-size:0.875rem;' }, '⬇️ ' + dlLabel)
+                ])
+              );
+            });
+          }
+        }
+      }
+
+      async function loadPage() {
+        try {
+          const res = await window.Pelwatta.fetchWithTimeout('content/pages/academic.json?_v=1.0', null, 9500);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          pageData = await res.json();
+        } catch (e) {
+          loadFailed = true;
+        }
+        renderBody();
+      }
+
+      setTimeout(() => {
+        if (!pageData && !loadFailed) {
+          loadFailed = true;
+          renderBody();
+        }
+      }, 10000);
+
+      if (window.i18n && window.i18n.onLanguageChange) window.i18n.onLanguageChange(renderBody);
+      window.addEventListener('languageChanged', renderBody);
+
+      loadPage();
+    })();
+  </script>
 </body>
 </html>

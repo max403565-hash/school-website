@@ -6,9 +6,9 @@
   },
   "historyTitle": {"si": "පාසල් ඉතිහාසය", "ta": "பள்ளி வரலாறு", "en": "School History"},
   "historyBody": {
-    "si": "1975 වසරේ ආරම්භ කරන ලද මෝ/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය, දශක ගණනාවක් පුරා පැල්වත්ත ප්‍රදේශයේ දරුවන්ට ගුණාත්මක අධ්‍යාපනයක් ලබාදෙමින් සිටී. කාලයත් සමඟ ශ්‍රේණි 1 සිට උසස් පෙළ දක්වා පුළුල් අධ්‍යාපනයක් සපයන ආයතනයක් බවට වර්ධනය විය.",
-    "ta": "1975 இல் நிறுவப்பட்ட மோ/பெல்வத்த நவோதயா இடைநிலைப் பள்ளி, பல தசாப்தங்களாக பெல்வத்த பகுதி மாணவர்களுக்கு தரமான கல்வியை வழங்கி வருகிறது.",
-    "en": "Founded in 1975, Mo/Pelwatta Navodya Secondary College has provided quality education to children of the Pelwatta area for decades, growing into an institution offering education from Grade 1 through Advanced Level."
+    "si": "මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය පැල්වත්ත ප්‍රදේශයේ දරුවන්ට ගුණාත්මක රජයේ අධ්‍යාපනයක් ලබාදෙමින් 1 ශ්‍රේණියේ සිට උසස් පෙළ දක්වා පුළුල් අධ්‍යාපනයක් සපයන ආයතනයකි.",
+    "ta": "மொ/பெல்வத்தை நவோத்யா இரண்டாம் நிலை கல்லூரி பெல்வத்தை பகுதி மாணவர்களுக்கு தரம் 1 முதல் உயர்தரம் வரை தரமான அரச கல்வியை வழங்கி வருகிறது.",
+    "en": "Mo/Pelwatta Navodya Secondary College provides free, quality government education to students in the Pelwatta area from Grade 1 through Advanced Level."
   },
   "visionTitle": {"si": "දැක්ම", "ta": "தொலைநோக்கு", "en": "Vision"},
   "visionBody": {
@@ -30,11 +30,11 @@
     "ta": "",
     "en": ""
   },
-  "mapEmbedUrl": "https://www.google.com/maps?q=6.7167,81.0833&z=14&output=embed",
+  "mapEmbedUrl": "",
   "mapNote": {
-    "si": "⚠️ මෙය තාවකාලික ස්ථානයකි — පාසලේ නිවැරදි Google Maps ලින්ක් එක admin panel එකෙන් යාවත්කාලීන කරන්න.",
-    "ta": "⚠️ இது தற்காலிக இடமாகும் — பள்ளியின் சரியான Google Maps இணைப்பை நிர்வாக பலகத்தில் புதுப்பிக்கவும்.",
-    "en": "⚠️ This is a placeholder location — update it with the school's exact Google Maps link via the admin panel."
+    "si": "පාසලේ නිවැරදි Google Maps සිතියම Admin Panel හි Site Settings හරහා එක් කළ පසු මෙහි දිස්වනු ඇත.",
+    "ta": "பள்ளியின் சரியான Google Maps வரைபடம் நிர்வாக பலகத்தின் Site Settings மூலம் இணைக்கப்பட்ட பின் இங்கு தோன்றும்.",
+    "en": "The school's Google Maps view will appear here once an embed link is saved in Site Settings."
   },
-  "getDirectionsUrl": "https://www.google.com/maps?q=6.7167,81.0833"
+  "getDirectionsUrl": ""
 }

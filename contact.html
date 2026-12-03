@@ -1,179 +1,324 @@
+<!-- Website developed by [S.A.Chanuk Mithuja] -->
 <!DOCTYPE html>
-<html lang="si">
+<html lang="si" class="lang-si">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact Us — Mo/Pelwatta Navodya Secondary College</title>
-<meta property="og:title" content="Contact Us — Mo/Pelwatta Navodya Secondary College">
-<meta property="og:description" content="Official contact channels for Mo/Pelwatta Navodya Secondary College, Monaragala.">
-<meta property="og:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Contact Us — Mo/Pelwatta Navodya Secondary College">
-<meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg">
-<link rel="icon" href="images/crest.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;700;800&family=Noto+Sans+Tamil:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="pelwatta-page" content="contact" />
+  <title>සම්බන්ධ වන්න — මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය</title>
+  <meta name="description" content="Official contact channels, school office address, and location for Mo/Pelwatta Navodya Secondary College." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact Us — Mo/Pelwatta Navodya Secondary College" />
+  <meta property="og:description" content="Official contact channels for Mo/Pelwatta Navodya Secondary College, Monaragala." />
+  <meta property="og:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact Us — Mo/Pelwatta Navodya Secondary College" />
+  <meta name="twitter:description" content="Official contact channels for Mo/Pelwatta Navodya Secondary College, Monaragala." />
+  <meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="images/crest.svg" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<div id="site-header"></div>
-<main id="main">
-  <div class="container breadcrumb" id="breadcrumb"></div>
-  <div class="container page-hero">
-    <h1 id="page-title"></h1>
-    <p id="page-intro"></p>
-  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <section class="section container">
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:24px; margin-bottom:32px;">
-      <!-- Direct Email Card -->
-      <div class="card" style="padding:24px; display:flex; flex-direction:column; justify-content:space-between;">
-        <div>
-          <div style="font-size:2rem; margin-bottom:8px;">✉️</div>
-          <h2 id="email-card-title" style="margin-top:0; font-size:1.3rem; border:none; padding:0; color:var(--maroon);"></h2>
-          <p id="email-card-desc" style="color:var(--muted); font-size:0.95rem; margin-bottom:16px;"></p>
-          <div style="background:var(--maroon-subtle); padding:12px 16px; border-radius:8px; margin-bottom:18px;">
-            <div style="font-size:0.8rem; color:var(--muted); font-weight:700;">OFFICIAL INBOX</div>
-            <a id="email-link" style="font-weight:700; font-size:1.05rem; color:var(--maroon); word-break:break-all;"></a>
-          </div>
-        </div>
-        <a id="email-btn" class="btn" style="text-align:center;"></a>
-      </div>
+  <div id="site-header-root"></div>
 
-      <!-- Telephone Inquiries Card -->
-      <div class="card" style="padding:24px; display:flex; flex-direction:column; justify-content:space-between;">
-        <div>
-          <div style="font-size:2rem; margin-bottom:8px;">📞</div>
-          <h2 id="phone-card-title" style="margin-top:0; font-size:1.3rem; border:none; padding:0; color:var(--maroon);"></h2>
-          <p id="phone-card-desc" style="color:var(--muted); font-size:0.95rem; margin-bottom:16px;"></p>
-          <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:18px;">
-            <div style="background:var(--gold-subtle); padding:12px 16px; border-radius:8px;">
-              <div style="font-size:0.8rem; color:var(--gold-dark); font-weight:700;">PRINCIPAL & OFFICE DIRECT</div>
-              <a id="phone-link-1" style="font-weight:800; font-size:1.2rem; color:var(--text);"></a>
-            </div>
-            <div style="background:var(--bg); padding:10px 16px; border-radius:8px; border:1px solid var(--border); display:none;">
-              <div style="font-size:0.8rem; color:var(--muted); font-weight:700;">ADMINISTRATION DESK</div>
-              <a id="phone-link-2" style="font-weight:700; font-size:1.05rem; color:var(--text);"></a>
-            </div>
-          </div>
-        </div>
-        <div style="font-size:0.85rem; color:var(--muted);" id="office-hours-banner"></div>
-      </div>
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="nav.home">මුල් පිටුව</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current" id="bc-current" data-i18n="nav.contact">සම්බන්ධ වන්න</span>
+      </nav>
     </div>
 
-    <!-- Details & Location Grid -->
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:24px;">
-      <div class="card" style="padding:24px;">
-        <h2 id="details-title" style="font-size:1.3rem; margin-top:0;"></h2>
-        <div style="display:flex; flex-direction:column; gap:14px; font-size:0.95rem;">
-          <p style="margin:0;"><strong>📍 <span id="label-address"></span>:</strong><br><span id="detail-address"></span></p>
-          <p style="margin:0;"><strong>🕒 <span id="office-hours-title"></span>:</strong><br><span id="office-hours"></span></p>
-          <p style="margin:0;"><strong>⚖️ <span id="rti-label"></span>:</strong><br><span id="rti-name"></span></p>
-          <p style="margin:0;"><strong>🏛️ Census ID:</strong> 18452 · Ministry of Education Sri Lanka</p>
+    <header class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="page-hero-badge" data-i18n="school.type">රජයේ පාසලකි</span>
+        <h1 class="page-hero-title" id="page-title" data-i18n="nav.contact">සම්බන්ධ වන්න</h1>
+        <p class="page-hero-subtitle" id="page-intro">පූරණය වෙමින් පවතී...</p>
+      </div>
+    </header>
+
+    <section class="section container" style="padding-bottom:3.5rem;">
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:1.5rem; margin-bottom:2rem;">
+        <!-- Email Card -->
+        <div class="card" style="padding:1.5rem; display:flex; flex-direction:column; justify-content:space-between;">
+          <div>
+            <div style="font-size:2rem; margin-bottom:0.5rem;" aria-hidden="true">✉️</div>
+            <h2 id="email-card-title" style="margin-top:0; font-size:1.25rem; color:var(--maroon);"></h2>
+            <p id="email-card-desc" style="color:var(--muted); font-size:0.95rem; margin-bottom:1rem;"></p>
+            <div style="background:var(--maroon-subtle); padding:0.75rem 1rem; border-radius:var(--radius-md); margin-bottom:1.1rem;">
+              <div style="font-size:0.75rem; color:var(--muted); font-weight:700; text-transform:uppercase;" id="email-box-label">Official Inbox</div>
+              <a id="email-link" style="font-weight:700; font-size:1rem; color:var(--maroon); overflow-wrap:anywhere;"></a>
+            </div>
+          </div>
+          <a id="email-btn" class="btn-primary" style="display:none; text-align:center;"></a>
+        </div>
+
+        <!-- Phone Card -->
+        <div class="card" style="padding:1.5rem; display:flex; flex-direction:column; justify-content:space-between;">
+          <div>
+            <div style="font-size:2rem; margin-bottom:0.5rem;" aria-hidden="true">📞</div>
+            <h2 id="phone-card-title" style="margin-top:0; font-size:1.25rem; color:var(--maroon);"></h2>
+            <p id="phone-card-desc" style="color:var(--muted); font-size:0.95rem; margin-bottom:1rem;"></p>
+            <div style="display:flex; flex-direction:column; gap:0.65rem; margin-bottom:1.1rem;">
+              <div style="background:var(--gold-subtle); padding:0.75rem 1rem; border-radius:var(--radius-md);">
+                <div style="font-size:0.75rem; color:var(--gold-dark); font-weight:700; text-transform:uppercase;" id="phone-box-label">Principal &amp; Office Direct</div>
+                <a id="phone-link-1" style="font-weight:700; font-size:1.05rem; color:var(--text-main);"></a>
+              </div>
+              <div id="phone-2-box" style="background:var(--bg); padding:0.65rem 1rem; border-radius:var(--radius-md); border:1px solid var(--border); display:none;">
+                <div style="font-size:0.75rem; color:var(--muted); font-weight:700; text-transform:uppercase;">Administration Desk</div>
+                <a id="phone-link-2" style="font-weight:700; font-size:1rem; color:var(--text-main);"></a>
+              </div>
+            </div>
+          </div>
+          <div style="font-size:0.875rem; color:var(--muted);" id="office-hours-banner"></div>
         </div>
       </div>
 
-      <div class="card" style="padding:24px;">
-        <h2 id="location-title" style="font-size:1.3rem; margin-top:0;"></h2>
-        <div class="map-embed"><iframe id="map-iframe" loading="lazy" title="School Location Map"></iframe></div>
+      <!-- Administrative Details & Location -->
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:1.5rem;">
+        <div class="card" style="padding:1.5rem;">
+          <h2 id="details-title" class="section-heading-accent" style="margin-top:0;"></h2>
+          <div style="display:flex; flex-direction:column; gap:0.9rem; font-size:0.95rem;">
+            <p id="addr-row" style="margin:0; display:none;"><strong>📍 <span id="label-address"></span>:</strong><br><span id="detail-address"></span></p>
+            <p id="hours-row" style="margin:0; display:none;"><strong>🕒 <span id="office-hours-title"></span>:</strong><br><span id="office-hours"></span></p>
+            <p id="rti-row" style="margin:0; display:none;"><strong>⚖️ <span id="rti-label"></span>:</strong><br><span id="rti-name"></span></p>
+            <p id="census-row" style="margin:0; display:none;"><strong>🏛️ <span id="census-label"></span>:</strong> <span id="census-val"></span></p>
+            <p id="pending-details-msg" class="muted" style="margin:0; display:none;"></p>
+          </div>
+        </div>
+
+        <div class="card" style="padding:1.5rem;" id="location-card">
+          <h2 id="location-title" class="section-heading-accent" style="margin-top:0;"></h2>
+          <div class="notice-box info" id="contact-map-note" style="display:none; margin-bottom:1rem;"></div>
+          <div class="map-embed" id="contact-map-wrap" style="display:none;">
+            <iframe id="map-iframe" loading="lazy" title="School Location Map" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div style="margin-top:1rem;">
+            <a id="contact-directions-btn" class="btn-primary" target="_blank" rel="noopener noreferrer" style="display:none;"></a>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
-</main>
-<footer class="site-footer" id="site-footer"></footer>
-<script src="assets/app.js"></script>
-<script>
-function renderBody(page, common){
-  const lang = getLang();
-  document.getElementById('breadcrumb').innerHTML = `<a href="index.html">${t(common.nav.home)}</a> / <span>${t(common.nav.contact)}</span>`;
-  document.getElementById('page-title').textContent = t(common.nav.contact);
-  document.getElementById('page-intro').textContent = t(page.intro);
+    </section>
+  </main>
 
-  // Email Card
-  const s = SITE.settings || {};
-  const emailVal = (s.email && s.email.trim()) || (page.email && page.email.trim()) || '';
-  const phonesList = (s.phones && Array.isArray(s.phones) && s.phones.filter(p => p && p.trim())) || (page.phone ? [page.phone] : []);
-  const phone1 = phonesList[0] || '';
-  const phone2 = phonesList[1] || '';
-  const mapUrl = (s.googleMaps && s.googleMaps.embedUrl && s.googleMaps.embedUrl.startsWith('https://www.google.com/maps/embed')) ? s.googleMaps.embedUrl : (page.mapEmbedUrl || '');
-  const addressText = t((s.address) || common.location);
-  const hoursText = t((s.officeHours) || page.officeHours);
-  const rtiText = (s.rtiOfficer && s.rtiOfficer.name && t(s.rtiOfficer.name)) || (page.rtiOfficerName || '');
+  <div id="site-footer-root"></div>
 
-  document.getElementById('email-card-title').textContent = t(page.emailUsTitle);
-  document.getElementById('email-card-desc').textContent = t(page.emailUsDesc);
-  const emailLinkEl = document.getElementById('email-link');
-  const emailBtnEl = document.getElementById('email-btn');
-  if (emailVal) {
-    emailLinkEl.textContent = emailVal;
-    emailLinkEl.href = `mailto:${emailVal}`;
-    emailBtnEl.style.display = '';
-    emailBtnEl.textContent = t(page.emailButton);
-    emailBtnEl.href = `mailto:${emailVal}?subject=School%20Inquiry%20-%20Mo/Pelwatta%20Navodya%20College`;
-  } else {
-    emailLinkEl.textContent = lang === 'en' ? 'Email address will be updated soon.' : (lang === 'ta' ? 'மின்னஞ்சல் முகவரி விரைவில் புதுப்பிக்கப்படும்.' : 'විද්‍යුත් තැපැල් ලිපිනය නුදුරේදීම යාවත්කාලීන කරනු ලැබේ.');
-    emailLinkEl.removeAttribute('href');
-    emailBtnEl.style.display = 'none';
-  }
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    (function () {
+      'use strict';
 
-  // Phone Card
-  document.getElementById('phone-card-title').textContent = t(page.callUsTitle);
-  document.getElementById('phone-card-desc').textContent = t(page.callUsDesc);
-  const p1El = document.getElementById('phone-link-1');
-  const p2El = document.getElementById('phone-link-2');
-  if (phone1) {
-    p1El.parentElement.style.display = '';
-    p1El.textContent = phone1;
-    p1El.href = `tel:${phone1.replace(/[^0-9+]/g, '')}`;
-  } else {
-    p1El.parentElement.style.display = '';
-    p1El.textContent = lang === 'en' ? 'Telephone numbers will be updated soon.' : (lang === 'ta' ? 'தொலைபேசி எண்கள் விரைவில் புதுப்பிக்கப்படும்.' : 'දුරකථන අංක නුදුරේදීම යාවත්කාලීන කරනු ලැබේ.');
-    p1El.removeAttribute('href');
-  }
-  if (phone2) {
-    p2El.parentElement.style.display = '';
-    p2El.textContent = phone2;
-    p2El.href = `tel:${phone2.replace(/[^0-9+]/g, '')}`;
-  } else {
-    p2El.parentElement.style.display = 'none';
-  }
+      let pageData = null;
+      let loadFailed = false;
 
-  if (hoursText) {
-    document.getElementById('office-hours-banner').innerHTML = `🕒 <strong>${t(page.officeHoursTitle)}:</strong> ${hoursText}`;
-  } else {
-    document.getElementById('office-hours-banner').textContent = '';
-  }
+      function getLang() {
+        return (window.i18n && window.i18n.getLanguage) ? window.i18n.getLanguage() : 'si';
+      }
 
-  // Details
-  const detailsHead = lang === 'en' ? 'School Administrative Details' : (lang === 'ta' ? 'பாடசாலை நிர்வாக விபரங்கள்' : 'පාසල් පරිපාලන විස්තර');
-  const locHead = lang === 'en' ? 'Campus Location' : (lang === 'ta' ? 'பாடசாலை அமைவிடம்' : 'පාසල් පිහිටීම');
-  const addrLabel = lang === 'en' ? 'Address' : (lang === 'ta' ? 'முகவரி' : 'ලිපිනය');
-  document.getElementById('details-title').textContent = detailsHead;
-  document.getElementById('location-title').textContent = locHead;
-  document.getElementById('label-address').textContent = addrLabel;
-  document.getElementById('detail-address').textContent = addressText || (lang === 'en' ? 'Pelwatta, Monaragala, Sri Lanka' : 'පැල්වත්ත, මොනරාගල, ශ්‍රී ලංකාව');
-  document.getElementById('office-hours-title').textContent = t(page.officeHoursTitle);
-  document.getElementById('office-hours').textContent = hoursText || '—';
-  
-  const rtiP = document.getElementById('rti-label')?.parentElement;
-  if (rtiText && rtiText.trim()) {
-    if (rtiP) rtiP.style.display = '';
-    document.getElementById('rti-label').textContent = t(page.rtiTitle);
-    document.getElementById('rti-name').textContent = rtiText;
-  } else {
-    if (rtiP) rtiP.style.display = 'none';
-  }
+      function renderBody() {
+        const el = window.Pelwatta.el;
+        const clearEl = window.Pelwatta.clearEl;
+        const pick = window.Pelwatta.pickText;
+        const lang = getLang();
+        const s = window.Pelwatta.getSettings ? window.Pelwatta.getSettings() : {};
 
-  const mapFrame = document.getElementById('map-iframe');
-  if (mapUrl && mapUrl.startsWith('https://www.google.com/maps/embed')) {
-    mapFrame.src = mapUrl;
-    mapFrame.parentElement.style.display = '';
-  } else {
-    mapFrame.parentElement.style.display = 'none';
-  }
-}
-initPage('contact', 'content/pages/contact.json', renderBody);
-</script>
+        const navLabel = lang === 'en' ? 'Contact Us' : (lang === 'ta' ? 'தொடர்பு கொள்ள' : 'සම්බන්ධ වන්න');
+        const tEl = document.getElementById('page-title');
+        const bcEl = document.getElementById('bc-current');
+        if (tEl) tEl.textContent = navLabel;
+        if (bcEl) bcEl.textContent = navLabel;
+
+        const introEl = document.getElementById('page-intro');
+        if (!pageData) {
+          if (loadFailed && introEl) {
+            introEl.textContent = lang === 'en'
+              ? 'Contact details could not be loaded right now.'
+              : (lang === 'ta' ? 'தொடர்பு விபரங்களை இப்போது ஏற்ற முடியவில்லை.' : 'සම්බන්ධතා තොරතුරු දැනට පූරණය කළ නොහැකි විය.');
+          }
+          return;
+        }
+
+        if (introEl) introEl.textContent = pick(pageData.intro, lang);
+
+        const emailVal = (s.email && String(s.email).trim()) || (pageData.email && String(pageData.email).trim()) || '';
+        const phonesList = (Array.isArray(s.phones) && s.phones.filter(p => p && String(p).trim())) ||
+                           (pageData.phone ? [pageData.phone] : []);
+        const phone1 = phonesList[0] ? String(phonesList[0]).trim() : '';
+        const phone2 = phonesList[1] ? String(phonesList[1]).trim() : '';
+        const addressText = pick(s.address, lang).trim();
+        const hoursText = (pick(s.officeHours, lang) || pick(pageData.officeHours, lang) || '').trim();
+        const rtiText = (s.rtiOfficer && s.rtiOfficer.name && pick(s.rtiOfficer.name, lang).trim()) || (pageData.rtiOfficerName && String(pageData.rtiOfficerName).trim()) || '';
+        const censusNo = (s.censusNo && String(s.censusNo).trim()) || '';
+
+        // Email Card
+        document.getElementById('email-card-title').textContent = pick(pageData.emailUsTitle, lang);
+        document.getElementById('email-card-desc').textContent = pick(pageData.emailUsDesc, lang);
+        const emailLinkEl = document.getElementById('email-link');
+        const emailBtnEl = document.getElementById('email-btn');
+        if (emailVal) {
+          emailLinkEl.textContent = emailVal;
+          emailLinkEl.href = 'mailto:' + emailVal;
+          emailBtnEl.style.display = 'inline-flex';
+          emailBtnEl.textContent = pick(pageData.emailButton, lang);
+          emailBtnEl.href = 'mailto:' + emailVal + '?subject=School%20Inquiry';
+        } else {
+          emailLinkEl.textContent = lang === 'en' ? 'Email address will be updated soon.' : (lang === 'ta' ? 'மின்னஞ்சல் முகவரி விரைவில் புதுப்பிக்கப்படும்.' : 'විද්‍යුත් තැපැල් ලිපිනය නුදුරේදීම යාවත්කාලීන කරනු ලැබේ.');
+          emailLinkEl.removeAttribute('href');
+          emailBtnEl.style.display = 'none';
+        }
+
+        // Phone Card
+        document.getElementById('phone-card-title').textContent = pick(pageData.callUsTitle, lang);
+        document.getElementById('phone-card-desc').textContent = pick(pageData.callUsDesc, lang);
+        const p1El = document.getElementById('phone-link-1');
+        const p2Box = document.getElementById('phone-2-box');
+        const p2El = document.getElementById('phone-link-2');
+        if (phone1) {
+          p1El.textContent = phone1;
+          p1El.href = 'tel:' + phone1.replace(/[^0-9+]/g, '');
+        } else {
+          p1El.textContent = lang === 'en' ? 'Telephone number will be updated soon.' : (lang === 'ta' ? 'தொலைபேசி எண் விரைவில் புதுப்பிக்கப்படும்.' : 'දුරකථන අංකය නුදුරේදීම යාවත්කාලීන කරනු ලැබේ.');
+          p1El.removeAttribute('href');
+        }
+        if (phone2 && p2Box && p2El) {
+          p2Box.style.display = '';
+          p2El.textContent = phone2;
+          p2El.href = 'tel:' + phone2.replace(/[^0-9+]/g, '');
+        } else if (p2Box) {
+          p2Box.style.display = 'none';
+        }
+
+        const hoursBanner = document.getElementById('office-hours-banner');
+        if (hoursBanner) {
+          clearEl(hoursBanner);
+          if (hoursText) {
+            hoursBanner.appendChild(document.createTextNode('🕒 '));
+            hoursBanner.appendChild(el('strong', null, pick(pageData.officeHoursTitle, lang) + ': '));
+            hoursBanner.appendChild(document.createTextNode(hoursText));
+          }
+        }
+
+        // Administrative Details Card (show ONLY populated rows)
+        document.getElementById('details-title').textContent = lang === 'en' ? 'School Administrative Details' : (lang === 'ta' ? 'பாடசாலை நிர்வாக விபரங்கள்' : 'පාසල් පරිපාලන විස්තර');
+        document.getElementById('location-title').textContent = lang === 'en' ? 'Campus Location' : (lang === 'ta' ? 'பாடசாலை அமைவிடம்' : 'පාසල් පිහිටීම');
+
+        let visibleDetailRows = 0;
+        const addrRow = document.getElementById('addr-row');
+        if (addressText) {
+          addrRow.style.display = '';
+          document.getElementById('label-address').textContent = lang === 'en' ? 'Address' : (lang === 'ta' ? 'முகவரி' : 'ලිපිනය');
+          document.getElementById('detail-address').textContent = addressText;
+          visibleDetailRows++;
+        } else {
+          addrRow.style.display = 'none';
+        }
+
+        const hoursRow = document.getElementById('hours-row');
+        if (hoursText) {
+          hoursRow.style.display = '';
+          document.getElementById('office-hours-title').textContent = pick(pageData.officeHoursTitle, lang);
+          document.getElementById('office-hours').textContent = hoursText;
+          visibleDetailRows++;
+        } else {
+          hoursRow.style.display = 'none';
+        }
+
+        const rtiRow = document.getElementById('rti-row');
+        if (rtiText) {
+          rtiRow.style.display = '';
+          document.getElementById('rti-label').textContent = pick(pageData.rtiTitle, lang);
+          document.getElementById('rti-name').textContent = rtiText;
+          visibleDetailRows++;
+        } else {
+          rtiRow.style.display = 'none';
+        }
+
+        const censusRow = document.getElementById('census-row');
+        if (censusNo) {
+          censusRow.style.display = '';
+          document.getElementById('census-label').textContent = lang === 'en' ? 'Census ID' : (lang === 'ta' ? 'கணக்கெடுப்பு எண்' : 'සංගණන අංකය');
+          document.getElementById('census-val').textContent = censusNo + ' · Ministry of Education Sri Lanka';
+          visibleDetailRows++;
+        } else {
+          censusRow.style.display = 'none';
+        }
+
+        const pendingMsg = document.getElementById('pending-details-msg');
+        if (pendingMsg) {
+          if (visibleDetailRows === 0) {
+            pendingMsg.style.display = '';
+            pendingMsg.textContent = lang === 'en'
+              ? 'Official address, office hours, and RTI officer details will be displayed here once added in Site Settings.'
+              : (lang === 'ta' ? 'முகவரி மற்றும் அலுவலக விபரங்கள் Site Settings மூலம் சேர்க்கப்பட்ட பின் இங்கே தோன்றும்.' : 'නිල ලිපිනය, කාර්යාල වේලාවන් සහ තොරතුරු නිලධාරී විස්තර Site Settings හරහා එක් කළ පසු මෙහි දිස්වනු ඇත.');
+          } else {
+            pendingMsg.style.display = 'none';
+          }
+        }
+
+        // Map & Directions
+        const mapUrl = (s.googleMaps && typeof s.googleMaps.embedUrl === 'string' && s.googleMaps.embedUrl.startsWith('https://www.google.com/maps/embed'))
+          ? s.googleMaps.embedUrl
+          : ((pageData.mapEmbedUrl && pageData.mapEmbedUrl.startsWith('https://www.google.com/maps/embed')) ? pageData.mapEmbedUrl : '');
+        const dirUrl = (s.googleMaps && window.Pelwatta.isRealExternalUrl(s.googleMaps.directionsUrl) ? s.googleMaps.directionsUrl : '');
+
+        const mapWrap = document.getElementById('contact-map-wrap');
+        const mapFrame = document.getElementById('map-iframe');
+        const mapNote = document.getElementById('contact-map-note');
+        const dirBtn = document.getElementById('contact-directions-btn');
+
+        if (mapUrl && mapFrame && mapWrap) {
+          mapFrame.src = mapUrl;
+          mapWrap.style.display = 'block';
+          if (mapNote) mapNote.style.display = 'none';
+        } else {
+          if (mapWrap) mapWrap.style.display = 'none';
+          if (mapNote) {
+            mapNote.style.display = 'block';
+            mapNote.textContent = lang === 'en' ? 'School map embed will be displayed here once added in Site Settings.' : (lang === 'ta' ? 'வரைபட அமைவிடம் விரைவில் சேர்க்கப்படும்.' : 'පාසලේ Google Maps සිතියම Site Settings හරහා එක් කළ පසු මෙහි දිස්වනු ඇත.');
+          }
+        }
+
+        if (dirBtn) {
+          if (dirUrl) {
+            dirBtn.href = dirUrl;
+            dirBtn.style.display = 'inline-flex';
+            dirBtn.textContent = lang === 'en' ? '🗺️ Open in Google Maps' : (lang === 'ta' ? '🗺️ Google Maps இல் திறக்க' : '🗺️ Google Maps හි විවෘත කරන්න');
+          } else {
+            dirBtn.style.display = 'none';
+          }
+        }
+      }
+
+      async function loadPage() {
+        try {
+          const res = await window.Pelwatta.fetchWithTimeout('content/pages/contact.json?_v=1.0', null, 9500);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          pageData = await res.json();
+        } catch (e) {
+          loadFailed = true;
+        }
+        renderBody();
+      }
+
+      setTimeout(() => {
+        if (!pageData && !loadFailed) {
+          loadFailed = true;
+          renderBody();
+        }
+      }, 10000);
+
+      if (window.i18n && window.i18n.onLanguageChange) window.i18n.onLanguageChange(renderBody);
+      window.addEventListener('languageChanged', renderBody);
+      window.addEventListener('settingsLoaded', renderBody);
+
+      loadPage();
+    })();
+  </script>
 </body>
 </html>

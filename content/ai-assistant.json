@@ -6,7 +6,7 @@
     "create_edit_pages": true,
     "write_news": true,
     "translate": true,
-    "adjust_styling": false,
+    "adjust_styling": true,
     "check_content": true
   },
   "tone": "formal_educational",

@@ -1,204 +1,247 @@
+<!-- Website developed by [S.A.Chanuk Mithuja] -->
 <!DOCTYPE html>
 <html lang="si" class="lang-si">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>News & Events | පුවත් සහ නිවේදන - Mo/Pelwatta Navodya Secondary College</title>
-  <meta name="description" content="Announcements, term exams, circulars, and student milestones." />
-  
+  <meta name="pelwatta-page" content="news" />
+  <title>පුවත් සහ සිදුවීම් — මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය</title>
+  <meta name="description" content="Official school announcements, term examination timetables, circulars, and student milestones." />
+
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="News & Events - Mo/Pelwatta Navodya Secondary College" />
+  <meta property="og:title" content="News & Events — Mo/Pelwatta Navodya Secondary College" />
   <meta property="og:description" content="Announcements, term exams, circulars, and student milestones." />
   <meta property="og:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="News & Events - Mo/Pelwatta Navodya Secondary College" />
+  <meta name="twitter:title" content="News & Events — Mo/Pelwatta Navodya Secondary College" />
   <meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
 
   <link rel="icon" type="image/svg+xml" href="images/crest.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Header Root -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <div id="site-header-root"></div>
 
-  <!-- Page Banner -->
-  <section class="page-banner">
+  <main id="main">
     <div class="container">
-      <h1 class="page-title" data-i18n="nav.news">පුවත් සහ නිවේදන</h1>
-      <p class="page-subtitle">පාසලේ වැදගත් තොරතුරු, වාර විභාග සහ විශේෂ සිදුවීම්</p>
-      <div class="breadcrumbs">
-        <a href="index.html" data-i18n="nav.home">Home</a> &gt; <span data-i18n="nav.news">News & Events</span>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="nav.home">මුල් පිටුව</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current" data-i18n="nav.news">පුවත් සහ සිදුවීම්</span>
+      </nav>
+    </div>
+
+    <header class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="page-hero-badge" data-i18n="school.type">රජයේ පාසලකි</span>
+        <h1 class="page-hero-title" data-i18n="nav.news">පුවත් සහ නිවේදන</h1>
+        <p class="page-hero-subtitle" id="page-subtitle">පාසලේ වැදගත් තොරතුරු, වාර විභාග සහ විශේෂ සිදුවීම්</p>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <main class="container" style="padding: 3.5rem 1rem;">
-    <!-- Search & Filter Controls -->
-    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 2.5rem;">
-      <!-- Category Filter -->
-      <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;" id="category-filters"></div>
-
-      <!-- Search Input -->
-      <div style="min-width: 0; max-width: 320px; width: 100%;">
-        <input type="text" id="news-search-input" class="form-input" placeholder="පුවත් සොයන්න (Search news...)" />
-      </div>
-    </div>
-
-    <!-- News Grid -->
-    <div class="news-grid" id="news-listing-grid"></div>
-
-    <div id="no-news-found" style="display: none; text-align: center; padding: 4rem 1rem; color: var(--text-muted);">
-      <p style="font-size: 1.2rem;">කිසිදු පුවතක් හමු නොවීය (No articles match your criteria).</p>
-    </div>
-
-    <!-- School Facebook Updates Section (Shown ONLY when real URL configured) -->
-    <section class="facebook-feed-section" id="news-facebook-section" style="margin-top: 3.5rem; display: none;">
-      <div class="facebook-feed-layout">
-        <div class="facebook-feed-info">
-          <span class="facebook-feed-badge" id="fb-badge">
-            <span>📘</span> <span id="fb-badge-text" data-i18n="facebook.badge">නිල Facebook පිටුව</span>
-          </span>
-          <h2 class="facebook-feed-title" id="fb-title" data-i18n="facebook.title">නවතම ෆේස්බුක් තොරතුරු සහ ඡායාරූප</h2>
-          <p class="facebook-feed-desc" id="fb-desc" data-i18n="facebook.desc">පාසලේ දෛනික ක්‍රියාකාරකම්, විශේෂ උත්සව සහ ඡායාරූප නැරඹීමට අපගේ නිල Facebook පිටුව සමඟ සම්බන්ධ වන්න.</p>
-          <div>
-            <a href="https://www.facebook.com/YOUR_PAGE" target="_blank" rel="noopener noreferrer" class="facebook-btn" id="fb-action-btn">
-              <span>🌐</span> <span id="fb-action-btn-text" data-i18n="facebook.button">අපගේ Facebook පිටුවට පිවිසෙන්න</span> &rarr;
-            </a>
-          </div>
-        </div>
-        <div class="facebook-container" id="fb-feed-container">
-          <div class="facebook-placeholder" id="fb-placeholder">
-            <div class="facebook-placeholder-icon">f</div>
-            <p class="facebook-placeholder-text" id="fb-placeholder-text" data-i18n="facebook.fallbackText">Facebook පුවත් පූරණය නොවන්නේ නම් හෝ අවහිර කර ඇත්නම් පහත බොත්තම මගින් සෘජුව පිවිසෙන්න.</p>
-            <a href="https://www.facebook.com/YOUR_PAGE" target="_blank" rel="noopener noreferrer" class="facebook-btn" id="fb-fallback-btn">
-              <span id="fb-fallback-btn-text" data-i18n="facebook.button">අපගේ Facebook පිටුවට පිවිසෙන්න</span> &rarr;
-            </a>
-          </div>
+    <div class="container" style="padding-top: var(--space-8); padding-bottom: var(--space-16);">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem;">
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;" id="category-filters" role="group" aria-label="Filter news by category"></div>
+        <div style="min-width: 0; max-width: 320px; width: 100%;">
+          <input type="search" id="news-search-input" class="form-input" aria-label="Search news articles" placeholder="පුවත් සොයන්න..." />
         </div>
       </div>
-    </section>
+
+      <div class="news-grid" id="news-listing-grid">
+        <div class="muted" id="news-loading">පුවත් පූරණය වෙමින් පවතී...</div>
+      </div>
+
+      <div id="no-news-found" style="display: none; text-align: center; padding: 3rem 1rem; color: var(--color-gray-600);">
+        <p style="font-size: 1.05rem; margin: 0;">කිසිදු පුවතක් හමු නොවීය.</p>
+      </div>
+
+      <!-- School Facebook Updates Section (Shown ONLY when real Facebook URL configured in Site Settings) -->
+      <section class="facebook-feed-section" id="news-facebook-section" style="margin-top: 3.5rem; display: none;">
+        <div class="facebook-feed-layout">
+          <div class="facebook-feed-info">
+            <span class="facebook-feed-badge" id="fb-badge">
+              <span aria-hidden="true">📘</span> <span id="fb-badge-text" data-i18n="facebook.badge">නිල Facebook පිටුව</span>
+            </span>
+            <h2 class="facebook-feed-title" id="fb-title" data-i18n="facebook.title">නවතම ෆේස්බුක් තොරතුරු සහ ඡායාරූප</h2>
+            <p class="facebook-feed-desc" id="fb-desc" data-i18n="facebook.desc">පාසලේ දෛනික ක්‍රියාකාරකම්, විශේෂ උත්සව සහ ඡායාරූප නැරඹීමට අපගේ නිල Facebook පිටුව සමඟ සම්බන්ධ වන්න.</p>
+            <div>
+              <a href="contact.html" target="_blank" rel="noopener noreferrer" class="facebook-btn" id="fb-action-btn">
+                <span aria-hidden="true">🌐</span> <span id="fb-action-btn-text" data-i18n="facebook.button">අපගේ Facebook පිටුවට පිවිසෙන්න</span> <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+          <div class="facebook-container" id="fb-feed-container">
+            <div class="facebook-placeholder" id="fb-placeholder">
+              <div class="facebook-placeholder-icon" aria-hidden="true">f</div>
+              <p class="facebook-placeholder-text" id="fb-placeholder-text" data-i18n="facebook.fallbackText">Facebook පුවත් පූරණය නොවන්නේ නම් හෝ අවහිර කර ඇත්නම් පහත බොත්තම මගින් සෘජුව පිවිසෙන්න.</p>
+              <a href="contact.html" target="_blank" rel="noopener noreferrer" class="facebook-btn" id="fb-fallback-btn">
+                <span id="fb-fallback-btn-text" data-i18n="facebook.button">අපගේ Facebook පිටුවට පිවිසෙන්න</span> <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <!-- Footer Root -->
   <div id="site-footer-root"></div>
 
-  <!-- Scripts -->
   <script src="js/i18n.js"></script>
   <script src="js/common.js"></script>
   <script>
     (function () {
-      // =============================================================================
-      // SCHOOL FACEBOOK PAGE CONFIGURATION
-      // Replace this placeholder URL with your school's official Facebook page URL.
-      // Example: "https://www.facebook.com/pelwattacollege"
-      // =============================================================================
-      const FACEBOOK_PAGE_URL = "https://www.facebook.com/YOUR_PAGE";
+      'use strict';
 
       let newsIndexData = null;
+      let loadFailed = false;
       let activeCategory = 'all';
       let searchQuery = '';
+      let fbInitialized = false;
+
+      function getLang() {
+        return (window.i18n && window.i18n.getLanguage) ? window.i18n.getLanguage() : 'si';
+      }
 
       async function loadData() {
-        if (window.i18n && window.i18n.fetchJSON) {
-          newsIndexData = await window.i18n.fetchJSON('content/news/index.json');
-        } else {
-          try {
-            const res = await fetch('content/news/index.json');
-            newsIndexData = await res.json();
-          } catch (e) {}
+        try {
+          const res = await window.Pelwatta.fetchWithTimeout('content/news/index.json?_v=1.0', null, 9500);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          newsIndexData = await res.json();
+        } catch (e) {
+          loadFailed = true;
         }
         renderContent();
       }
 
       function renderContent() {
-        if (!newsIndexData) return;
-        const lang = window.i18n ? window.i18n.getLanguage() : 'si';
-        const pick = window.i18n ? window.i18n.pickLang : (o => (o && o[lang]) || '');
+        const el = window.Pelwatta.el;
+        const clearEl = window.Pelwatta.clearEl;
+        const pick = window.Pelwatta.pickText;
+        const cleanRelPath = window.Pelwatta.cleanRelPath;
+        const lang = getLang();
 
-        const sub = document.querySelector('.page-subtitle');
+        const sub = document.getElementById('page-subtitle');
         if (sub) {
-          sub.textContent = lang === 'en' 
-            ? 'Official school notices, term examinations, and special milestones' 
+          sub.textContent = lang === 'en'
+            ? 'Official school notices, term examinations, and special milestones'
             : (lang === 'ta' ? 'பாடசாலையின் முக்கிய தகவல்கள், தவணைப் பரீட்சைகள் மற்றும் நிகழ்வுகள்' : 'පාසලේ වැදගත් තොරතුරු, වාර විභාග සහ විශේෂ සිදුවීම්');
         }
         const sInput = document.getElementById('news-search-input');
         if (sInput) {
-          sInput.placeholder = lang === 'en' ? 'Search notices...' : (lang === 'ta' ? 'செய்திகளைத் தேடுக...' : 'පුවත් සොයන්න...');
+          sInput.placeholder = lang === 'en' ? 'Search news...' : (lang === 'ta' ? 'செய்திகளைத் தேடுக...' : 'පුවත් සොයන්න...');
         }
-
-        // Render Categories
-        const catContainer = document.getElementById('category-filters');
-        catContainer.innerHTML = (newsIndexData.categories || []).map(cat => `
-          <button type="button" class="lang-btn ${activeCategory === cat.id ? 'active' : ''}" 
-                  style="border: 1px solid var(--border); color: var(--navy); padding: 0.5rem 1rem; border-radius: 9999px; font-weight:600; cursor:pointer;" 
-                  data-cat="${cat.id}">
-            ${pick(cat.title, lang)}
-          </button>
-        `).join('');
-
-        // Filter & Search
-        const articles = newsIndexData.articles || [];
-        const filtered = articles.filter(item => {
-          const matchCat = activeCategory === 'all' || item.category === activeCategory;
-          const title = pick(item.title, lang).toLowerCase();
-          const excerpt = pick(item.excerpt || item.description, lang).toLowerCase();
-          const matchQuery = !searchQuery || title.includes(searchQuery) || excerpt.includes(searchQuery);
-          return matchCat && matchQuery;
-        });
 
         const grid = document.getElementById('news-listing-grid');
         const emptyMsg = document.getElementById('no-news-found');
 
-        if (filtered.length === 0) {
-          grid.innerHTML = '';
-          emptyMsg.querySelector('p').textContent = lang === 'en' 
-            ? 'No notices match your search criteria.' 
-            : (lang === 'ta' ? 'எந்த செய்திகளும் பொருந்தவில்லை.' : 'කිසිදු පුවතක් හමු නොවීය.');
-          emptyMsg.style.display = 'block';
+        if (!newsIndexData) {
+          if (loadFailed && grid) {
+            clearEl(grid);
+            if (emptyMsg) {
+              emptyMsg.querySelector('p').textContent = lang === 'en'
+                ? 'Unable to load news articles right now.'
+                : (lang === 'ta' ? 'செய்திகளை இப்போது ஏற்ற முடியவில்லை.' : 'පුවත් දැනට පූරණය කළ නොහැකි විය.');
+              emptyMsg.style.display = 'block';
+            }
+          }
           return;
         }
 
-        emptyMsg.style.display = 'none';
-        grid.innerHTML = filtered.map(item => {
-          const cleanTitle = pick(item.title, lang);
-          const cleanExcerpt = pick(item.excerpt || item.description, lang);
-          const defaultHref = `news-detail.html?id=${item.id}`;
-          const thumbUrl = (item.thumbnail || '').replace(/^\/+/, '');
-
-          return `
-          <article class="news-card">
-            <a href="${defaultHref}" class="news-card-img-wrapper" aria-label="${cleanTitle}">
-              <img src="${thumbUrl}" alt="${cleanTitle}" class="news-card-img" loading="lazy" />
-            </a>
-            <div class="news-card-body">
-              <div class="news-card-meta">
-                <span>📅 ${item.date}</span>
-                <span aria-hidden="true">·</span>
-                <span style="text-transform: capitalize; color: var(--gold-dark); font-weight: 600;">${item.category}</span>
-              </div>
-              <h3 class="news-card-title">
-                <a href="${defaultHref}">${cleanTitle}</a>
-              </h3>
-              <p class="news-card-excerpt">${cleanExcerpt}</p>
-              <div class="news-card-footer">
-                <a href="${defaultHref}">
-                  ${lang === 'si' ? 'සම්පූර්ණ පුවත' : (lang === 'ta' ? 'முழு விபரம்' : 'Read Full Notice')} &rarr;
-                </a>
-              </div>
-            </div>
-          </article>
-        `;
-        }).join('');
-
-        // Attach category events
-        catContainer.querySelectorAll('button').forEach(btn => {
-          btn.addEventListener('click', () => {
-            activeCategory = btn.getAttribute('data-cat');
-            renderContent();
+        const catContainer = document.getElementById('category-filters');
+        if (catContainer) {
+          clearEl(catContainer);
+          (newsIndexData.categories || []).forEach(cat => {
+            catContainer.appendChild(
+              el('button', {
+                type: 'button',
+                class: 'filter-pill' + (activeCategory === cat.id ? ' active' : ''),
+                'data-cat': cat.id,
+                onClick: () => {
+                  activeCategory = cat.id;
+                  renderContent();
+                }
+              }, pick(cat.title, lang))
+            );
           });
+        }
+
+        const articles = newsIndexData.articles || [];
+        const filtered = articles.filter(item => {
+          const matchCat = activeCategory === 'all' || item.category === activeCategory;
+          const searchHaystack = [
+            pick(item.title, 'si'), pick(item.title, 'ta'), pick(item.title, 'en'),
+            pick(item.excerpt || item.description, 'si'),
+            pick(item.excerpt || item.description, 'ta'),
+            pick(item.excerpt || item.description, 'en')
+          ].join(' ').toLowerCase();
+          return matchCat && (!searchQuery || searchHaystack.includes(searchQuery));
         });
 
-        // Facebook section translations
+        clearEl(grid);
+        if (!filtered.length) {
+          if (emptyMsg) {
+            emptyMsg.querySelector('p').textContent = lang === 'en'
+              ? 'No news articles match your search criteria.'
+              : (lang === 'ta' ? 'எந்த செய்திகளும் பொருந்தவில்லை.' : 'කිසිදු පුවතක් හමු නොවීය.');
+            emptyMsg.style.display = 'block';
+          }
+        } else {
+          if (emptyMsg) emptyMsg.style.display = 'none';
+          const readLabel = lang === 'si' ? 'සම්පූර්ණ පුවත' : (lang === 'ta' ? 'முழு விபரம்' : 'Read Full Notice');
+
+          filtered.forEach(item => {
+            const cleanTitle = pick(item.title, lang);
+            const cleanExcerpt = pick(item.excerpt || item.description, lang);
+            const defaultHref = 'news-detail.html?id=' + encodeURIComponent(item.id || '');
+            const thumbUrl = cleanRelPath(item.thumbnail || '') || 'images/campus-hero.jpg';
+            const img = el('img', {
+              src: thumbUrl,
+              alt: cleanTitle,
+              class: 'news-card-img',
+              loading: 'lazy',
+              width: '400',
+              height: '225'
+            });
+            img.addEventListener('error', () => { img.style.display = 'none'; }, { once: true });
+
+            grid.appendChild(
+              el('article', { class: 'news-card' }, [
+                el('a', { href: defaultHref, class: 'news-card-img-wrapper', 'aria-label': cleanTitle }, img),
+                el('div', { class: 'news-card-body' }, [
+                  el('div', { class: 'news-card-meta' }, [
+                    el('span', null, '📅 ' + (item.date || '')),
+                    el('span', { 'aria-hidden': 'true' }, '·'),
+                    el('span', { style: 'text-transform:capitalize;color:var(--gold-dark);font-weight:600;' }, item.category || '')
+                  ]),
+                  el('h3', { class: 'news-card-title' }, el('a', { href: defaultHref }, cleanTitle)),
+                  el('p', { class: 'news-card-excerpt' }, cleanExcerpt),
+                  el('div', { class: 'news-card-footer' },
+                    el('a', { href: defaultHref }, readLabel + ' →')
+                  )
+                ])
+              ])
+            );
+          });
+        }
+
+        renderFacebookSection();
+      }
+
+      function renderFacebookSection() {
+        const fbSection = document.getElementById('news-facebook-section');
+        const settings = window.Pelwatta.getSettings ? window.Pelwatta.getSettings() : {};
+        const fbUrl = (settings && typeof settings.facebookUrl === 'string') ? settings.facebookUrl.trim() : '';
+        const isReal = window.Pelwatta.isRealExternalUrl(fbUrl) && fbUrl.toLowerCase().includes('facebook.com');
+
+        if (!isReal) {
+          if (fbSection) fbSection.style.display = 'none';
+          return;
+        }
+        if (fbSection) fbSection.style.display = '';
+
+        const lang = getLang();
         const fbBadge = document.getElementById('fb-badge-text');
         const fbTitle = document.getElementById('fb-title');
         const fbDesc = document.getElementById('fb-desc');
@@ -208,65 +251,41 @@
 
         if (fbBadge) fbBadge.textContent = lang === 'en' ? 'Official Facebook Page' : (lang === 'ta' ? 'உத்தியோகபூர்வ Facebook பக்கம்' : 'නිල Facebook පිටුව');
         if (fbTitle) fbTitle.textContent = lang === 'en' ? 'Latest Updates from Facebook' : (lang === 'ta' ? 'சமீபத்திய Facebook பதிவுகள் மற்றும் புகைப்படங்கள்' : 'නවතම ෆේස්බුක් තොරතුරු සහ ඡායාරූප');
-        if (fbDesc) fbDesc.textContent = lang === 'en' ? 'Stay connected with our campus life, recent achievements, event photos, and community updates on our official Facebook page.' : (lang === 'ta' ? 'பாடசாலையின் அன்றாட நடவடிக்கைகள், விசேட நிகழ்வுகள் மற்றும் புகைப்படங்களைக் காண எமது உத்தியோகபூர்வ Facebook பக்கத்துடன் இணையுங்கள்.' : 'පාසලේ දෛනික ක්‍රියාකාරකම්, විශේෂ උත්සව සහ ඡායාරූප නැරඹීමට අපගේ නිල Facebook පිටුව සමඟ සම්බන්ධ වන්න.');
+        if (fbDesc) fbDesc.textContent = lang === 'en'
+          ? 'Stay connected with our campus life, recent achievements, event photos, and community updates on our official Facebook page.'
+          : (lang === 'ta'
+            ? 'பாடசாலையின் அன்றாட நடவடிக்கைகள், விசேட நிகழ்வுகள் மற்றும் புகைப்படங்களைக் காண எமது உத்தியோகபூர்வ Facebook பக்கத்துடன் இணையுங்கள்.'
+            : 'පාසලේ දෛනික ක්‍රියාකාරකම්, විශේෂ උත්සව සහ ඡායාරූප නැරඹීමට අපගේ නිල Facebook පිටුව සමඟ සම්බන්ධ වන්න.');
         if (fbActionBtn) fbActionBtn.textContent = lang === 'en' ? 'Visit our Facebook page' : (lang === 'ta' ? 'எமது Facebook பக்கத்தைப் பார்வையிடவும்' : 'අපගේ Facebook පිටුවට පිවිසෙන්න');
-        if (fbPlaceholderText) fbPlaceholderText.textContent = lang === 'en' ? 'If the Facebook feed does not display or is blocked by your browser, visit our page directly.' : (lang === 'ta' ? 'Facebook பதிவுகள் ஏற்றப்படாவிட்டால் அல்லது தடுக்கப்பட்டிருந்தால் கீழேயுள்ள பொத்தானை அழுத்தவும்.' : 'Facebook පුවත් පූරණය නොවන්නේ නම් හෝ අවහිර කර ඇත්නම් පහත බොත්තම මගින් සෘජුව පිවිසෙන්න.');
+        if (fbPlaceholderText) fbPlaceholderText.textContent = lang === 'en'
+          ? 'If the Facebook feed does not display or is blocked by your browser, visit our page directly.'
+          : (lang === 'ta'
+            ? 'Facebook பதிவுகள் ஏற்றப்படாவிட்டால் அல்லது தடுக்கப்பட்டிருந்தால் கீழேயுள்ள பொத்தானை அழுத்தவும்.'
+            : 'Facebook පුවත් පූරණය නොවන්නේ නම් හෝ අවහිර කර ඇත්නම් පහත බොත්තම මගින් සෘජුව පිවිසෙන්න.');
         if (fbFallbackBtn) fbFallbackBtn.textContent = lang === 'en' ? 'Visit our Facebook page' : (lang === 'ta' ? 'எமது Facebook பக்கத்தைப் பார்வையிடவும்' : 'අපගේ Facebook පිටුවට පිවිසෙන්න');
-
-        initFacebookFeed();
-      }
-
-      let fbInitialized = false;
-      async function initFacebookFeed() {
-        const fbSection = document.getElementById('news-facebook-section');
-        let settingsUrl = '';
-        try {
-          const sRes = await fetch('content/settings.json');
-          if (sRes.ok) {
-            const sData = await sRes.json();
-            settingsUrl = (sData.facebookUrl || '').trim();
-          }
-        } catch (e) {}
-
-        const isReal = settingsUrl.startsWith('https://') &&
-                       !settingsUrl.includes('YOUR_PAGE') &&
-                       settingsUrl.includes('facebook.com');
-
-        if (!isReal) {
-          if (fbSection) fbSection.style.display = 'none';
-          return;
-        }
-
-        if (fbSection) fbSection.style.display = '';
-        const container = document.getElementById('fb-feed-container');
-        if (!container) return;
 
         const actionBtn = document.getElementById('fb-action-btn');
         const fallbackBtn = document.getElementById('fb-fallback-btn');
-        if (actionBtn) actionBtn.href = settingsUrl;
-        if (fallbackBtn) fallbackBtn.href = settingsUrl;
+        if (actionBtn) actionBtn.href = fbUrl;
+        if (fallbackBtn) fallbackBtn.href = fbUrl;
 
-        if (fbInitialized) return;
+        const container = document.getElementById('fb-feed-container');
+        if (!container || fbInitialized) return;
         fbInitialized = true;
 
         function loadIframe() {
           if (container.querySelector('iframe')) return;
-          const iframe = document.createElement('iframe');
-          iframe.className = 'facebook-iframe';
-          iframe.title = 'Official School Facebook Page Stream';
-          iframe.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share');
-          iframe.setAttribute('loading', 'lazy');
-
-          const encodedUrl = encodeURIComponent(settingsUrl);
-          iframe.src = `https://www.facebook.com/plugins/page.php?href=${encodedUrl}&tabs=timeline&width=500&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true`;
-
-          iframe.onload = () => {
+          const iframe = window.Pelwatta.el('iframe', {
+            class: 'facebook-iframe',
+            title: 'Official School Facebook Page Stream',
+            allow: 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share',
+            loading: 'lazy',
+            src: 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent(fbUrl) + '&tabs=timeline&width=500&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true'
+          });
+          iframe.addEventListener('load', () => {
             const placeholder = document.getElementById('fb-placeholder');
-            if (placeholder) {
-              placeholder.style.display = 'none';
-            }
-          };
-
+            if (placeholder) placeholder.style.display = 'none';
+          });
           container.appendChild(iframe);
         }
 
@@ -293,9 +312,16 @@
         });
       }
 
-      if (window.i18n && window.i18n.onLanguageChange) {
-        window.i18n.onLanguageChange(renderContent);
-      }
+      setTimeout(() => {
+        if (!newsIndexData && !loadFailed) {
+          loadFailed = true;
+          renderContent();
+        }
+      }, 10000);
+
+      if (window.i18n && window.i18n.onLanguageChange) window.i18n.onLanguageChange(renderContent);
+      window.addEventListener('languageChanged', renderContent);
+      window.addEventListener('settingsLoaded', renderFacebookSection);
 
       loadData();
     })();

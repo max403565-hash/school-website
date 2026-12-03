@@ -1,95 +1,222 @@
+<!-- Website developed by [S.A.Chanuk Mithuja] -->
 <!DOCTYPE html>
-<html lang="si">
+<html lang="si" class="lang-si">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gallery — Mo/Pelwatta Navodya Secondary College</title>
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Gallery — Mo/Pelwatta Navodya Secondary College" />
-  <meta property="og:description" content="Campus photo gallery of college events, sporting milestones, and student societies." />
-  <meta property="og:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Gallery — Mo/Pelwatta Navodya Secondary College" />
-  <meta name="twitter:description" content="Campus photo gallery of college events, sporting milestones, and student societies." />
-  <meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="pelwatta-page" content="gallery" />
+  <title>ඡායාරූප ගැලරිය — මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය</title>
+  <meta name="description" content="Campus photo gallery featuring school facilities, sports events, and ceremonies." />
 
-<link rel="icon" href="images/crest.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;700;800&family=Noto+Sans+Tamil:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Photo Gallery — Mo/Pelwatta Navodya Secondary College" />
+  <meta property="og:description" content="Campus photo gallery of college events, sporting milestones, and student societies." />
+  <meta property="og:image" content="https://max403565-hash.github.io/school-website/images/cultural-ceremony.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Photo Gallery — Mo/Pelwatta Navodya Secondary College" />
+  <meta name="twitter:description" content="Campus photo gallery of college events, sporting milestones, and student societies." />
+  <meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/cultural-ceremony.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="images/crest.svg" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<div id="site-header"></div>
-<main id="main">
-  <div class="container breadcrumb" id="breadcrumb"></div>
-  <div class="container page-hero">
-    <h1 id="page-title"></h1>
-    <p id="page-intro"></p>
-  </div>
-  <section class="section container">
-    <input class="search-box" id="search-box" type="search">
-    <div class="filters" id="filters"></div>
-    <div class="gallery-grid" id="grid"></div>
-    <p id="no-results" style="display:none;color:var(--muted)"></p>
-  </section>
-</main>
-<footer class="site-footer" id="site-footer"></footer>
-<script src="assets/app.js"></script>
-<script>
-let ALL_ITEMS = [];
-let currentCategory = 'all';
+  <a class="skip-link" href="#main">Skip to content</a>
 
-function applyFilters(page){
-  const q = document.getElementById('search-box').value.trim().toLowerCase();
-  const filtered = ALL_ITEMS.filter(item=>{
-    const inCategory = currentCategory === 'all' || item.category === currentCategory;
-    const caption = t(item.caption).toLowerCase();
-    const inSearch = q === '' || caption.includes(q);
-    return inCategory && inSearch;
-  });
-  const grid = document.getElementById('grid');
-  const noRes = document.getElementById('no-results');
-  if (filtered.length === 0){
-    grid.innerHTML = '';
-    noRes.style.display = 'block';
-    noRes.textContent = t(page.noResults);
-  } else {
-    noRes.style.display = 'none';
-    grid.innerHTML = filtered.map(item=>`
-      <figure onclick="openLightbox('${item.image}', '${t(item.caption).replace(/'/g,"\\'")}')">
-        <img src="${item.image}" alt="${t(item.caption)}" loading="lazy" width="240" height="160">
-        <figcaption>${t(item.caption)}</figcaption>
-      </figure>`).join('');
-  }
-}
+  <div id="site-header-root"></div>
 
-function renderBody(page, common){
-  document.getElementById('breadcrumb').innerHTML = `<a href="index.html">${t(common.nav.home)}</a> / <span>${t(common.nav.gallery)}</span>`;
-  document.getElementById('page-title').textContent = t(common.nav.gallery);
-  document.getElementById('page-intro').textContent = t(page.intro);
-  document.getElementById('search-box').placeholder = t(page.searchPlaceholder);
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="nav.home">මුල් පිටුව</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current" id="bc-current" data-i18n="nav.gallery">ඡායාරූප ගැලරිය</span>
+      </nav>
+    </div>
 
-  const catKeys = Object.keys(page.categories);
-  document.getElementById('filters').innerHTML = catKeys.map(k=>
-    `<button data-cat="${k}" class="${k===currentCategory?'active':''}">${t(page.categories[k])}</button>`
-  ).join('');
-  document.querySelectorAll('#filters button').forEach(b=>{
-    b.onclick = () => {
-      currentCategory = b.dataset.cat;
-      document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('active', x===b));
-      applyFilters(page);
-    };
-  });
+    <header class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="page-hero-badge" data-i18n="school.type">රජයේ පාසලකි</span>
+        <h1 class="page-hero-title" id="page-title" data-i18n="nav.gallery">ඡායාරූප ගැලරිය</h1>
+        <p class="page-hero-subtitle" id="page-intro">පූරණය වෙමින් පවතී...</p>
+      </div>
+    </header>
 
-  document.getElementById('search-box').oninput = () => applyFilters(page);
+    <section class="section container" style="padding-bottom:3.5rem;">
+      <input class="search-box" id="search-box" type="search" aria-label="Search gallery photos" placeholder="සොයන්න..." />
+      <div class="filters" id="filters" role="group" aria-label="Filter gallery by category"></div>
+      <div class="gallery-grid" id="grid">
+        <div class="muted" id="gallery-loading">ඡායාරූප පූරණය වෙමින් පවතී...</div>
+      </div>
+      <p id="no-results" class="muted" style="display:none; padding:1.5rem 0;"></p>
+    </section>
+  </main>
 
-  fetchJSON('content/gallery-items.json').then(items=>{
-    ALL_ITEMS = items;
-    applyFilters(page);
-  });
-}
-initPage('gallery', 'content/pages/gallery.json', renderBody);
-</script>
+  <div id="site-footer-root"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      let pageMeta = null;
+      let ALL_ITEMS = [];
+      let itemsLoaded = false;
+      let loadFailed = false;
+      let currentCategory = 'all';
+
+      function getLang() {
+        return (window.i18n && window.i18n.getLanguage) ? window.i18n.getLanguage() : 'si';
+      }
+
+      function applyFilters() {
+        const el = window.Pelwatta.el;
+        const clearEl = window.Pelwatta.clearEl;
+        const pick = window.Pelwatta.pickText;
+        const cleanRelPath = window.Pelwatta.cleanRelPath;
+        const lang = getLang();
+
+        const grid = document.getElementById('grid');
+        const noRes = document.getElementById('no-results');
+        const sBox = document.getElementById('search-box');
+        if (!grid || !noRes) return;
+
+        if (!itemsLoaded) {
+          if (loadFailed) {
+            clearEl(grid);
+            noRes.style.display = 'block';
+            noRes.textContent = lang === 'en' ? 'Unable to load gallery photos right now.' : (lang === 'ta' ? 'படங்களை இப்போது ஏற்ற முடியவில்லை.' : 'ඡායාරූප දැනට පූරණය කළ නොහැකි විය.');
+          }
+          return;
+        }
+
+        const q = (sBox ? sBox.value : '').trim().toLowerCase();
+        const filtered = ALL_ITEMS.filter(item => {
+          const inCategory = currentCategory === 'all' || item.category === currentCategory;
+          const captionAll = [
+            pick(item.caption, 'si'),
+            pick(item.caption, 'ta'),
+            pick(item.caption, 'en')
+          ].join(' ').toLowerCase();
+          return inCategory && (!q || captionAll.includes(q));
+        });
+
+        clearEl(grid);
+        if (!filtered.length) {
+          noRes.style.display = 'block';
+          noRes.textContent = (pageMeta && pick(pageMeta.noResults, lang)) ||
+            (lang === 'en' ? 'No matching photos found.' : (lang === 'ta' ? 'பொருந்தும் படங்கள் இல்லை.' : 'ගැලපෙන ඡායාරූප හමු නොවීය.'));
+          return;
+        }
+
+        noRes.style.display = 'none';
+        const lbPayload = filtered.map(item => ({
+          src: cleanRelPath(item.image || ''),
+          caption: pick(item.caption, lang),
+          alt: pick(item.caption, lang)
+        }));
+
+        filtered.forEach((item, idx) => {
+          const capText = pick(item.caption, lang);
+          const img = el('img', {
+            src: cleanRelPath(item.image || ''),
+            alt: capText,
+            loading: 'lazy',
+            width: '400',
+            height: '250'
+          });
+          img.addEventListener('error', () => {
+            const fig = img.closest('figure');
+            if (fig) fig.style.display = 'none';
+          }, { once: true });
+
+          const btn = el('button', {
+            type: 'button',
+            class: 'gallery-card-btn',
+            'aria-label': capText,
+            onClick: () => window.Pelwatta.openLightbox(lbPayload, idx)
+          }, [
+            img,
+            el('figcaption', null, capText)
+          ]);
+          grid.appendChild(el('figure', null, btn));
+        });
+      }
+
+      function renderBody() {
+        const el = window.Pelwatta.el;
+        const clearEl = window.Pelwatta.clearEl;
+        const pick = window.Pelwatta.pickText;
+        const lang = getLang();
+
+        const titleLabel = lang === 'en' ? 'Photo Gallery' : (lang === 'ta' ? 'படத்தொகுப்பு' : 'ඡායාරූප ගැලරිය');
+        const tEl = document.getElementById('page-title');
+        const bcEl = document.getElementById('bc-current');
+        if (tEl) tEl.textContent = titleLabel;
+        if (bcEl) bcEl.textContent = titleLabel;
+
+        const introEl = document.getElementById('page-intro');
+        const searchBox = document.getElementById('search-box');
+        const filtersEl = document.getElementById('filters');
+
+        if (pageMeta) {
+          if (introEl) introEl.textContent = pick(pageMeta.intro, lang);
+          if (searchBox) searchBox.placeholder = pick(pageMeta.searchPlaceholder, lang);
+          if (filtersEl && pageMeta.categories) {
+            clearEl(filtersEl);
+            Object.keys(pageMeta.categories).forEach(k => {
+              filtersEl.appendChild(
+                el('button', {
+                  type: 'button',
+                  class: k === currentCategory ? 'active' : '',
+                  'data-cat': k,
+                  onClick: () => {
+                    currentCategory = k;
+                    renderBody();
+                  }
+                }, pick(pageMeta.categories[k], lang))
+              );
+            });
+          }
+        }
+        applyFilters();
+      }
+
+      async function loadData() {
+        try {
+          const [mRes, iRes] = await Promise.all([
+            window.Pelwatta.fetchWithTimeout('content/pages/gallery.json?_v=1.0', null, 9500),
+            window.Pelwatta.fetchWithTimeout('content/gallery-items.json?_v=1.0', null, 9500)
+          ]);
+          if (mRes && mRes.ok) pageMeta = await mRes.json();
+          if (iRes && iRes.ok) {
+            ALL_ITEMS = await iRes.json();
+            itemsLoaded = true;
+          } else {
+            loadFailed = true;
+          }
+        } catch (e) {
+          loadFailed = true;
+        }
+        renderBody();
+      }
+
+      const searchEl = document.getElementById('search-box');
+      if (searchEl) searchEl.addEventListener('input', applyFilters);
+
+      setTimeout(() => {
+        if (!itemsLoaded && !loadFailed) {
+          loadFailed = true;
+          renderBody();
+        }
+      }, 10000);
+
+      if (window.i18n && window.i18n.onLanguageChange) window.i18n.onLanguageChange(renderBody);
+      window.addEventListener('languageChanged', renderBody);
+
+      loadData();
+    })();
+  </script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 {
   "schoolName": {
-    "si": "මෝ/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය",
-    "ta": "மோ/பெல்வத்த நவோதயா இடைநிலைப் பள்ளி",
+    "si": "මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය",
+    "ta": "மொ/பெல்வத்தை நவோத்யா இரண்டாம் நிலை கல்லூரி",
     "en": "Mo/Pelwatta Navodya Secondary College"
   },
   "location": {
@@ -40,7 +40,7 @@
     "privacyLink": {"si": "පෞද්ගලිකත්ව ප්‍රතිපත්තිය", "ta": "தனியுரிமைக் கொள்கை", "en": "Privacy Policy"},
     "termsLink": {"si": "නියම සහ කොන්දේසි", "ta": "விதிமுறைகள்", "en": "Terms of Use"},
     "rti": {"si": "තොරතුරු දැනගැනීමේ නිලධාරී (RTI)", "ta": "தகவல் அறியும் அதிகாரி (RTI)", "en": "Right to Information (RTI) Officer"},
-    "rtiName": {"si": "ලේකම් කාර්යාලය, දුරකථන: 055-XXXXXXX", "ta": "செயலக அலுவலகம், தொலைபேசி: 055-XXXXXXX", "en": "School Office, Tel: 055-XXXXXXX"},
+    "rtiName": {"si": "", "ta": "", "en": ""},
     "copyright": {"si": "සියලුම හිමිකම් ඇවිරිණි.", "ta": "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.", "en": "All rights reserved."},
     "freeSchoolNote": {"si": "ශ්‍රී ලංකා අධ්‍යාපන අමාත්‍යාංශය යටතේ ක්‍රියාත්මක වන නොමිලේ ජාතික පාසලකි.", "ta": "இலங்கை கல்வி அமைச்சின் கீழ் இயங்கும் இலவச தேசியப் பள்ளி.", "en": "A free national school operating under the Sri Lanka Ministry of Education."}
   }

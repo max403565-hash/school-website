@@ -57,6 +57,24 @@
     "ta": "",
     "en": ""
   },
+  "admissionsForm": {
+    "formId": "1FAIpQLSdgIyw0gj49Ljrr36KQYWYjjR0Zxa5L6gwgTSXRRwAbnwbdgA",
+    "entries": {
+      "studentName": "entry.1432907719",
+      "dob": "entry.1108585059",
+      "gender": "entry.1713704593",
+      "grade": "entry.1870348017",
+      "parentName": "entry.476165141",
+      "phone": "entry.791239928",
+      "email": "entry.1210606851",
+      "address": "entry.368470239"
+    },
+    "successMessage": {
+      "si": "ලියාපදිංචිය සාර්ථකයි! ඔබගේ අයදුම්පත් යොමු අංකය: {ref} වේ. වැඩිදුර තොරතුරු සඳහා පාසල් කාර්යාලය ඔබව සම්බන්ධ කරගනු ඇත.",
+      "ta": "விண்ணப்பம் வெற்றிகரமாக பதிவு செய்யப்பட்டது! உங்கள் குறிப்பு எண்: {ref}.",
+      "en": "Application submitted successfully! Your tracking Reference Number is: {ref}."
+    }
+  },
   "siteBaseUrl": "https://max403565-hash.github.io/school-website/",
   "developerCredit": "Website developed by S.A.Chanuk Mithuja"
 }

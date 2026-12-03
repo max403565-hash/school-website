@@ -1,127 +1,152 @@
+<!-- Website developed by [S.A.Chanuk Mithuja] -->
 <!DOCTYPE html>
 <html lang="si" class="lang-si">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SDS & Parents | පාසල් සංවර්ධන සමිතිය - Mo/Pelwatta Navodya Secondary College</title>
-  <meta name="description" content="Parent and alumni engagement in educational excellence and student welfare." />
-  
+  <meta name="pelwatta-page" content="sds-parents" />
+  <title>පාසල් සංවර්ධන සමිතිය සහ දෙමාපියන් — මො/පැල්වත්ත නවෝද්‍යා ද්විතීයික විද්‍යාලය</title>
+  <meta name="description" content="School Development Society initiatives, parent conferences, and alumni engagement." />
+
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="School Development Society & Parents - Mo/Pelwatta Navodya Secondary College" />
+  <meta property="og:title" content="School Development Society & Parents — Mo/Pelwatta Navodya Secondary College" />
   <meta property="og:description" content="Parent and alumni engagement in educational excellence and student welfare." />
   <meta property="og:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://max403565-hash.github.io/school-website/images/campus-hero.jpg" />
 
-
   <link rel="icon" type="image/svg+xml" href="images/crest.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Header Root -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <div id="site-header-root"></div>
 
-  <!-- Page Banner -->
-  <section class="page-banner">
+  <main id="main">
     <div class="container">
-      <h1 class="page-title" data-i18n="nav.sds">පාසල් සංවර්ධන සමිතිය</h1>
-      <p class="page-subtitle" id="sds-subtitle"></p>
-      <div class="breadcrumbs">
-        <a href="index.html" data-i18n="nav.home">Home</a> &gt; <span data-i18n="nav.sds">SDS & Parents</span>
-      </div>
-    </div>
-  </section>
-
-  <main class="container" style="padding: 3.5rem 1rem;">
-    <!-- Overview -->
-    <div style="margin-bottom: 3.5rem;">
-      <div class="section-header" style="text-align: left;">
-        <span class="section-badge" id="comm-badge"></span>
-        <h2 class="section-title" id="sds-title"></h2>
-      </div>
-      <div class="card" style="border-left: 4px solid var(--primary); padding:24px;">
-        <p style="font-size: 1.05rem; line-height: 1.8; color: var(--navy); margin:0;" id="sds-intro"></p>
-      </div>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="nav.home">මුල් පිටුව</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current" data-i18n="nav.sds">සංවර්ධන සමිතිය</span>
+      </nav>
     </div>
 
-    <!-- Initiatives -->
-    <div style="margin-bottom: 3.5rem;">
-      <div class="section-header" style="text-align: left;">
-        <span class="section-badge" id="proj-badge"></span>
-        <h2 class="section-title" id="proj-title"></h2>
+    <header class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="page-hero-badge" data-i18n="school.type">රජයේ පාසලකි</span>
+        <h1 class="page-hero-title" data-i18n="nav.sds">පාසල් සංවර්ධන සමිතිය</h1>
+        <p class="page-hero-subtitle" id="sds-subtitle">පූරණය වෙමින් පවතී...</p>
       </div>
+    </header>
 
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.5rem;" id="sds-initiatives-grid"></div>
-    </div>
+    <div class="container" style="padding-top: var(--space-8); padding-bottom: var(--space-16);">
+      <section style="margin-bottom: 3rem;">
+        <div class="section-header" style="text-align: left;">
+          <span class="section-badge" id="comm-badge"></span>
+          <h2 class="section-title" id="sds-title"></h2>
+        </div>
+        <div class="card" style="border-left: 4px solid var(--primary); padding: 1.5rem;">
+          <p style="font-size: 1.05rem; line-height: 1.8; color: var(--navy); margin: 0;" id="sds-intro">තොරතුරු පූරණය වෙමින් පවතී...</p>
+        </div>
+      </section>
 
-    <!-- Meetings Notice -->
-    <div class="card" style="background: var(--bg-subtle); padding:24px;">
-      <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--navy); margin-top: 0; margin-bottom: 0.5rem;" id="meetings-title"></h3>
-      <p style="font-size: 0.95rem; color: var(--text-muted); line-height: 1.7; margin:0;" id="meetings-desc"></p>
+      <section style="margin-bottom: 3rem;">
+        <div class="section-header" style="text-align: left;">
+          <span class="section-badge" id="proj-badge"></span>
+          <h2 class="section-title" id="proj-title"></h2>
+        </div>
+        <div class="card-grid" id="sds-initiatives-grid"></div>
+      </section>
+
+      <div class="card" style="background: var(--bg-subtle); padding: 1.5rem;">
+        <h3 style="font-size: 1.2rem; font-weight: 700; color: var(--navy); margin: 0 0 0.5rem;" id="meetings-title"></h3>
+        <p style="font-size: 0.95rem; color: var(--color-gray-600); line-height: 1.7; margin: 0;" id="meetings-desc"></p>
+      </div>
     </div>
   </main>
 
-  <!-- Footer Root -->
   <div id="site-footer-root"></div>
 
-  <!-- Scripts -->
   <script src="js/i18n.js"></script>
   <script src="js/common.js"></script>
   <script>
     (function () {
-      let sdsData = null;
+      'use strict';
 
-      async function loadData() {
-        if (window.i18n && window.i18n.fetchJSON) {
-          sdsData = await window.i18n.fetchJSON('content/sds.json');
-        } else {
-          try {
-            const res = await fetch('content/sds.json');
-            sdsData = await res.json();
-          } catch (e) {}
-        }
-        renderContent();
+      let sdsData = null;
+      let loadFailed = false;
+
+      function getLang() {
+        return (window.i18n && window.i18n.getLanguage) ? window.i18n.getLanguage() : 'si';
       }
 
       function renderContent() {
-        if (!sdsData) return;
-        const lang = window.i18n ? window.i18n.getLanguage() : 'si';
-        const pick = window.i18n ? window.i18n.pickLang : (o => (o && o[lang]) || '');
+        const el = window.Pelwatta.el;
+        const clearEl = window.Pelwatta.clearEl;
+        const pick = window.Pelwatta.pickText;
+        const lang = getLang();
 
-        if (sdsData.subtitle) {
-          document.getElementById('sds-subtitle').textContent = pick(sdsData.subtitle, lang);
+        if (!sdsData) {
+          if (loadFailed) {
+            const sub = document.getElementById('sds-subtitle');
+            const intro = document.getElementById('sds-intro');
+            if (sub) sub.textContent = '';
+            if (intro) {
+              intro.textContent = lang === 'en'
+                ? 'School Development Society details could not be loaded right now.'
+                : (lang === 'ta' ? 'அபிவிருத்தி சங்க விபரங்களை ஏற்ற முடியவில்லை.' : 'පාසල් සංවර්ධන සමිති තොරතුරු දැනට පූරණය කළ නොහැකි විය.');
+            }
+          }
+          return;
         }
-        if (sdsData.communityBadge) {
-          document.getElementById('comm-badge').textContent = pick(sdsData.communityBadge, lang);
-        }
+
+        if (sdsData.subtitle) document.getElementById('sds-subtitle').textContent = pick(sdsData.subtitle, lang);
+        if (sdsData.communityBadge) document.getElementById('comm-badge').textContent = pick(sdsData.communityBadge, lang);
         document.getElementById('sds-title').textContent = pick(sdsData.title, lang);
         document.getElementById('sds-intro').textContent = pick(sdsData.intro, lang);
 
-        if (sdsData.projectsBadge) {
-          document.getElementById('proj-badge').textContent = pick(sdsData.projectsBadge, lang);
-          document.getElementById('proj-title').textContent = pick(sdsData.projectsTitle, lang);
-        }
+        if (sdsData.projectsBadge) document.getElementById('proj-badge').textContent = pick(sdsData.projectsBadge, lang);
+        if (sdsData.projectsTitle) document.getElementById('proj-title').textContent = pick(sdsData.projectsTitle, lang);
         if (sdsData.meetings) {
           document.getElementById('meetings-title').textContent = pick(sdsData.meetings.title, lang);
           document.getElementById('meetings-desc').textContent = pick(sdsData.meetings.desc, lang);
         }
 
         const grid = document.getElementById('sds-initiatives-grid');
-        grid.innerHTML = (sdsData.initiatives || []).map(init => `
-          <div class="card" style="border-top: 3px solid var(--gold); padding:20px;">
-            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin-top: 0; margin-bottom: 0.5rem;">
-              ${pick(init.name, lang)}
-            </h3>
-            <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin:0;">
-              ${pick(init.desc, lang)}
-            </p>
-          </div>
-        `).join('');
+        if (grid) {
+          clearEl(grid);
+          (sdsData.initiatives || []).forEach(init => {
+            grid.appendChild(
+              el('div', { class: 'card', style: 'border-top:3px solid var(--gold);padding:1.25rem;' }, [
+                el('h3', { style: 'font-size:1.1rem;font-weight:700;color:var(--navy);margin:0 0 0.5rem;' }, pick(init.name, lang)),
+                el('p', { style: 'font-size:0.9rem;color:var(--color-gray-600);line-height:1.6;margin:0;' }, pick(init.desc, lang))
+              ])
+            );
+          });
+        }
       }
 
-      if (window.i18n && window.i18n.onLanguageChange) {
-        window.i18n.onLanguageChange(renderContent);
+      async function loadData() {
+        try {
+          const res = await window.Pelwatta.fetchWithTimeout('content/sds.json?_v=1.0', null, 9500);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          sdsData = await res.json();
+        } catch (e) {
+          loadFailed = true;
+        }
+        renderContent();
       }
+
+      setTimeout(() => {
+        if (!sdsData && !loadFailed) {
+          loadFailed = true;
+          renderContent();
+        }
+      }, 10000);
+
+      if (window.i18n && window.i18n.onLanguageChange) window.i18n.onLanguageChange(renderContent);
+      window.addEventListener('languageChanged', renderContent);
 
       loadData();
     })();
